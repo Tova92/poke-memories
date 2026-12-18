@@ -28,7 +28,7 @@ function createMetadataPlaceholder(message, variant)
             <rect width="550" height="320" rx="14" fill="${palette.background}" fill-opacity="0.35" />
             <rect x="5" y="5" width="540" height="310" rx="10" fill="none" stroke="${palette.border}" stroke-width="4" stroke-dasharray="10 7" />
             <rect x="220" y="65" width="110" height="90" rx="10" fill="none" stroke="${palette.accent}" stroke-width="8" />
-            <path d="M238 120 L265 90 L285 112 L312 78" fill="none" stroke="${palette.accent}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M238 140 L265 110 L285 132 L312 98" fill="none" stroke="${palette.accent}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
             <circle cx="300" cy="88" r="9" fill="${palette.accent}" />
             <text x="275" y="225" fill="${palette.accent}" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle">${message}</text>
         </svg>`;
