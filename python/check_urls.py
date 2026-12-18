@@ -20,35 +20,24 @@ MAX_WORKERS = 16
 URL_PATTERN = re.compile(r"https?://[^\s\"'<>]+", re.IGNORECASE)
 
 
-def find_urls(value, json_path="$"):
-    results = []
+def extract_urls(value):
+    if not isinstance(value, str):
+        return []
 
-    if isinstance(value, dict):
-        for key, item in value.items():
-            results.extend(
-                find_urls(item, f"{json_path}.{key}")
-            )
-
-    elif isinstance(value, list):
-        for index, item in enumerate(value):
-            results.extend(
-                find_urls(item, f"{json_path}[{index}]")
-            )
-
-    elif isinstance(value, str):
-        urls = URL_PATTERN.findall(value)
-
-        for url in urls:
-            url = url.rstrip(".,;:!?)]}")
-
-            if url:
-                results.append((url, json_path))
-
-    return results
+    return [
+        url.rstrip(".,;:!?)]}")
+        for url in URL_PATTERN.findall(value)
+        if url.rstrip(".,;:!?)]}")
+    ]
 
 
 def load_json_files():
-    files = sorted(DATA_DIR.rglob("*.json"))
+    files = sorted(
+        file_path
+        for file_path in DATA_DIR.rglob("*.json")
+        if file_path.name != "catalog-index.json"
+    )
+
     occurrences = []
 
     for file_path in files:
@@ -58,12 +47,46 @@ def load_json_files():
             with file_path.open("r", encoding="utf-8-sig") as file:
                 data = json.load(file)
 
-            for url, json_path in find_urls(data):
-                occurrences.append({
-                    "file": str(relative_path),
-                    "path": json_path,
-                    "url": url
-                })
+            if not isinstance(data, dict):
+                continue
+
+            for object_type in ("expansion", "group"):
+                item = data.get(object_type)
+
+                if not isinstance(item, dict):
+                    continue
+
+                item_id = item.get("id", "")
+
+                for field in ("logo", "symbol"):
+                    for url in extract_urls(item.get(field)):
+                        occurrences.append({
+                            "url": url,
+                            "type": (
+                                "expansions"
+                                if object_type == "expansion"
+                                else "groups"
+                            ),
+                            "id": item_id,
+                            "field": field
+                        })
+
+            cards = data.get("cards", [])
+
+            if isinstance(cards, list):
+                for card in cards:
+                    if not isinstance(card, dict):
+                        continue
+
+                    card_id = card.get("id", "")
+
+                    for url in extract_urls(card.get("image")):
+                        occurrences.append({
+                            "url": url,
+                            "type": "card",
+                            "id": card_id,
+                            "field": "image"
+                        })
 
         except Exception as error:
             print(f"[JSON ERROR] {relative_path}: {error}")
@@ -110,9 +133,7 @@ def check_url(url):
 
                 return {
                     "status": status,
-                    "result": result,
-                    "final_url": final_url,
-                    "detail": ""
+                    "result": result
                 }
 
         except urllib.error.HTTPError as error:
@@ -127,35 +148,27 @@ def check_url(url):
                     else "FORBIDDEN"
                     if error.code in (401, 403)
                     else "HTTP ERROR"
-                ),
-                "final_url": error.geturl(),
-                "detail": str(error.reason)
+                )
             }
 
         except TimeoutError:
             return {
                 "status": "",
-                "result": "TIMEOUT",
-                "final_url": "",
-                "detail": "Tempo di attesa superato"
+                "result": "TIMEOUT"
             }
 
-        except Exception as error:
+        except Exception:
             if method == "HEAD":
                 continue
 
             return {
                 "status": "",
-                "result": "ERROR",
-                "final_url": "",
-                "detail": str(error)
+                "result": "ERROR"
             }
 
     return {
         "status": "",
-        "result": "ERROR",
-        "final_url": "",
-        "detail": "Impossibile verificare l'indirizzo"
+        "result": "ERROR"
     }
 
 
@@ -178,33 +191,29 @@ def main():
     print(f"URL distinti: {len(unique_urls)}")
     print()
 
-    if not unique_urls:
-        print("Nessun URL trovato.")
-        return
-
     results = {}
 
-    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
-        for index, result in enumerate(
-            executor.map(check_url, unique_urls),
-            start=1
-        ):
-            url = unique_urls[index - 1]
-            results[url] = result
+    if unique_urls:
+        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+            for index, result in enumerate(
+                executor.map(check_url, unique_urls),
+                start=1
+            ):
+                url = unique_urls[index - 1]
+                results[url] = result
 
-            print(
-                f"[{index}/{len(unique_urls)}] "
-                f"{result['result']}: {url}"
-            )
+                print(
+                    f"[{index}/{len(unique_urls)}] "
+                    f"{result['result']}: {url}"
+                )
 
     columns = [
         "result",
         "status",
         "url",
-        "final_url",
-        "json_file",
-        "json_path",
-        "detail"
+        "type",
+        "id",
+        "field"
     ]
 
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
@@ -232,10 +241,9 @@ def main():
                 "result": result["result"],
                 "status": result["status"],
                 "url": occurrence["url"],
-                "final_url": result["final_url"],
-                "json_file": occurrence["file"],
-                "json_path": occurrence["path"],
-                "detail": result["detail"]
+                "type": occurrence["type"],
+                "id": occurrence["id"],
+                "field": occurrence["field"]
             })
 
     summary = Counter(
