@@ -290,18 +290,12 @@ function renderFavorites(openItem)
         button.style.setProperty("--progress", `${percentage}%`);
         button.addEventListener("click", () => openItem(id));
 
-        const image = metadata?.logo || metadata?.symbol;
-
-        if (image)
-        {
-            const logo = document.createElement("img");
-            logo.className = "series-item-logo";
-            logo.src = image;
-            logo.alt = "";
-            logo.loading = "lazy";
-
-            button.appendChild(logo);
-        }
+        const logo = document.createElement("img");
+        logo.className = "series-item-logo";
+        
+        setMetadataImage(logo, metadata?.logo || metadata?.symbol);
+        
+        button.appendChild(logo);
 
         const details = document.createElement("div");
         details.className = "series-item-details";
