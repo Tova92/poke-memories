@@ -14,8 +14,8 @@ DATA_DIR = PROJECT_DIR / "data"
 REPORT_DIR = PROJECT_DIR / "reports"
 OUTPUT_FILE = REPORT_DIR / "url_report.csv"
 
-TIMEOUT = 15
-MAX_WORKERS = 8
+TIMEOUT = 10
+MAX_WORKERS = 16
 
 URL_PATTERN = re.compile(r"https?://[^\s\"'<>]+", re.IGNORECASE)
 
@@ -49,7 +49,6 @@ def find_urls(value, json_path="$"):
 
 def load_json_files():
     files = sorted(DATA_DIR.rglob("*.json"))
-
     occurrences = []
 
     for file_path in files:
@@ -69,7 +68,7 @@ def load_json_files():
         except Exception as error:
             print(f"[JSON ERROR] {relative_path}: {error}")
 
-    return occurrences
+    return occurrences, len(files)
 
 
 def check_url(url):
@@ -167,14 +166,14 @@ def main():
 
     print("Ricerca dei file JSON...")
 
-    occurrences = load_json_files()
+    occurrences, json_file_count = load_json_files()
 
     unique_urls = sorted({
         item["url"]
         for item in occurrences
     })
 
-    print(f"File JSON analizzati: {len(list(DATA_DIR.rglob('*.json')))}")
+    print(f"File JSON analizzati: {json_file_count}")
     print(f"Occorrenze URL: {len(occurrences)}")
     print(f"URL distinti: {len(unique_urls)}")
     print()
@@ -209,6 +208,7 @@ def main():
     ]
 
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
     with OUTPUT_FILE.open(
         "w",
         newline="",
@@ -224,6 +224,9 @@ def main():
 
         for occurrence in occurrences:
             result = results[occurrence["url"]]
+
+            if result["result"] == "OK":
+                continue
 
             writer.writerow({
                 "result": result["result"],
@@ -254,7 +257,13 @@ def main():
     ):
         print(f"{name}: {summary[name]}")
 
+    problem_urls = sum(
+        1 for result in results.values()
+        if result["result"] != "OK"
+    )
+
     print()
+    print(f"URL da controllare: {problem_urls}")
     print(f"Rapporto salvato in: {OUTPUT_FILE}")
 
 
