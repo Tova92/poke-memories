@@ -12,7 +12,8 @@ from pathlib import Path
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_DIR / "data"
-OUTPUT_FILE = Path(__file__).resolve().parent / "url_report.csv"
+REPORT_DIR = PROJECT_DIR / "reports"
+OUTPUT_FILE = REPORT_DIR / "url_report.csv"
 
 TIMEOUT = 15
 MAX_WORKERS = 8
@@ -208,6 +209,7 @@ def main():
         "detail"
     ]
 
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
     with OUTPUT_FILE.open(
         "w",
         newline="",
