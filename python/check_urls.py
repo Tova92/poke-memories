@@ -1,7 +1,6 @@
 import csv
 import json
 import re
-import sys
 import urllib.error
 import urllib.request
 
