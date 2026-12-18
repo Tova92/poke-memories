@@ -1,6 +1,7 @@
 import { state, elements } from "./state.js";
 import { saveCollection } from "./dataStore.js";
 import { getItemMetadata, getTotalCardCount } from "./data.js";
+import { setMetadataImage } from "./images.js";
 
 const expandedCategories = new Set();
 
