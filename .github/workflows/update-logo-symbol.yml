@@ -1,0 +1,35 @@
+name: Update Logo Symbol URLs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-logo-symbol:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+
+      - name: Update logo and symbol URLs
+        run: python python/update_logo_symbol.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/expansions data/groups
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update logo and symbol URLs"
+            git push
+          fi
