@@ -6,13 +6,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
-source_file = DATA / "expansios.json"
+source_file = DATA / "expansions.json"
 
 with source_file.open("r", encoding="utf-8") as file:
     images = json.load(file)
 
 if not isinstance(images, list):
-    raise ValueError("Il file expansios.json non contiene una lista valida")
+    raise ValueError("Il file expansions.json non contiene una lista valida")
 
 image_data = {
     item["id"]: item
