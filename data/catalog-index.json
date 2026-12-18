@@ -7,8 +7,8 @@
             "month": 9,
             "language": "it",
             "cardCount": 191,
-            "logo": "https://media.pokemoncentral.it/wiki/2/2b/Logo_30_Anniversario.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/0/0a/SimboloSet30%C2%BA_Anniversario.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/0/0a/SimboloSet30%C2%BA_Anniversario.png",
+            "logo": "https://media.pokemoncentral.it/wiki/2/25/30_Anniversario_logo.png"
         },
         {
             "id": "AOR",
@@ -18,8 +18,8 @@
             "language": "it",
             "cardCount": 100,
             "yellowAAlternateCardCount": 1,
-            "logo": "https://media.pokemoncentral.it/wiki/1/1f/Logo_Antiche_Origini.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/1/1d/SimboloSetAntiche_Origini.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/1/1d/SimboloSetAntiche_Origini.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/85/Antiche_Origini_logo.png"
         },
         {
             "id": "AQ",
@@ -28,8 +28,8 @@
             "month": 4,
             "language": "it",
             "cardCount": 186,
-            "logo": "https://media.pokemoncentral.it/wiki/3/36/Logo_Aquapolis.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/91/SimboloSetAquapolis.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/91/SimboloSetAquapolis.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/4/48/Aquapolis_logo.png"
         },
         {
             "id": "AR",
@@ -38,8 +38,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 111,
-            "logo": "https://media.pokemoncentral.it/wiki/1/17/Logo_Arceus.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/b/b4/SimboloSetArceus.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/b/b4/SimboloSetArceus.png",
+            "logo": "https://media.pokemoncentral.it/wiki/4/41/Arceus_logo.png"
         },
         {
             "id": "ASC",
@@ -48,8 +48,8 @@
             "month": 1,
             "language": "it",
             "cardCount": 295,
-            "logo": "https://media.pokemoncentral.it/wiki/2/2c/Logo_Ascesa_Eroica.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/97/SimboloSetAscesa_Eroica.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/97/SimboloSetAscesa_Eroica.png",
+            "logo": "https://media.pokemoncentral.it/wiki/c/c6/Ascesa_Eroica_logo.png"
         },
         {
             "id": "ASR",
@@ -58,8 +58,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 246,
-            "logo": "https://media.pokemoncentral.it/wiki/c/c7/Logo_Lucentezza_Siderale.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/21/SimboloSetLucentezza_Siderale.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/21/SimboloSetLucentezza_Siderale.png",
+            "logo": "https://media.pokemoncentral.it/wiki/4/4b/Lucentezza_Siderale_logo.png"
         },
         {
             "id": "BCR",
@@ -68,8 +68,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 153,
-            "logo": "https://media.pokemoncentral.it/wiki/c/c7/Logo_Confini_Varcati.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/a/a0/SimboloSetConfini_Varcati.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/a0/SimboloSetConfini_Varcati.png",
+            "logo": "https://media.pokemoncentral.it/wiki/2/2c/Confini_Varcati_logo.png"
         },
         {
             "id": "BKP",
@@ -79,8 +79,8 @@
             "language": "it",
             "cardCount": 123,
             "yellowAAlternateCardCount": 3,
-            "logo": "https://media.pokemoncentral.it/wiki/6/6b/Logo_Turbocrash.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/f/fa/SimboloSetTurbocrash.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/f/fa/SimboloSetTurbocrash.png",
+            "logo": "https://media.pokemoncentral.it/wiki/7/77/Turbocrash_logo.png"
         },
         {
             "id": "BKT",
@@ -90,8 +90,8 @@
             "language": "it",
             "cardCount": 164,
             "yellowAAlternateCardCount": 1,
-            "logo": "https://media.pokemoncentral.it/wiki/9/98/Logo_Turboblitz.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/a/af/SimboloSetTurboblitz.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/af/SimboloSetTurboblitz.png",
+            "logo": "https://media.pokemoncentral.it/wiki/7/70/Turboblitz_logo.png"
         },
         {
             "id": "BLK",
@@ -100,8 +100,8 @@
             "month": 7,
             "language": "it",
             "cardCount": 172,
-            "logo": "https://media.pokemoncentral.it/wiki/5/51/Logo_Luce_Nera.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/0/0f/SimboloSetLuce_Nera.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/0/0f/SimboloSetLuce_Nera.png",
+            "logo": "https://media.pokemoncentral.it/wiki/2/20/Luce_Nera_logo.png"
         },
         {
             "id": "BLW",
@@ -110,8 +110,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 115,
-            "logo": "https://media.pokemoncentral.it/wiki/1/12/Logo_Nero_e_Bianco.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/7f/SimboloSetNero_e_Bianco.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/7f/SimboloSetNero_e_Bianco.png",
+            "logo": "https://media.pokemoncentral.it/wiki/f/fb/Nero_e_Bianco_logo.png"
         },
         {
             "id": "BRS",
@@ -120,8 +120,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 216,
-            "logo": "https://media.pokemoncentral.it/wiki/b/bd/Logo_Astri_Lucenti.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/f/f6/SimboloSetAstri_Lucenti.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/f/f6/SimboloSetAstri_Lucenti.png",
+            "logo": "https://media.pokemoncentral.it/wiki/5/54/Astri_Lucenti_logo.png"
         },
         {
             "id": "BS",
@@ -130,8 +130,8 @@
             "month": 3,
             "language": "it",
             "cardCount": 102,
-            "logo": "https://media.pokemoncentral.it/wiki/c/cb/Logo_Set_Base.png",
-            "symbol": null
+            "symbol": null,
+            "logo": "https://media.pokemoncentral.it/wiki/5/54/Set_Base_logo.png"
         },
         {
             "id": "BST",
@@ -140,8 +140,8 @@
             "month": 3,
             "language": "it",
             "cardCount": 183,
-            "logo": "https://media.pokemoncentral.it/wiki/b/be/Logo_Stili_di_Lotta.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/c/cf/SimboloSetStili_di_Lotta.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/c/cf/SimboloSetStili_di_Lotta.png",
+            "logo": "https://media.pokemoncentral.it/wiki/d/d5/Stili_di_Lotta_logo.png"
         },
         {
             "id": "BUS",
@@ -151,8 +151,8 @@
             "language": "it",
             "cardCount": 169,
             "yellowAAlternateCardCount": 8,
-            "logo": "https://media.pokemoncentral.it/wiki/4/4b/Logo_Ombre_Infuocate.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/4/4b/SimboloSetOmbre_Infuocate.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/4/4b/SimboloSetOmbre_Infuocate.png",
+            "logo": "https://media.pokemoncentral.it/wiki/3/3a/Ombre_Infuocate_logo.png"
         },
         {
             "id": "CEC",
@@ -162,8 +162,8 @@
             "language": "it",
             "cardCount": 271,
             "yellowAAlternateCardCount": 1,
-            "logo": "https://media.pokemoncentral.it/wiki/4/45/Logo_Eclissi_Cosmica.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/f/fe/SimboloSetEclissi_Cosmica.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/f/fe/SimboloSetEclissi_Cosmica.png",
+            "logo": "https://media.pokemoncentral.it/wiki/6/62/Eclissi_Cosmica_logo.png"
         },
         {
             "id": "CEL",
@@ -172,8 +172,8 @@
             "month": 10,
             "language": "it",
             "cardCount": 50,
-            "logo": "https://media.pokemoncentral.it/wiki/9/9c/Logo_Gran_Festa.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/8/83/SimboloSetGran_Festa.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/8/83/SimboloSetGran_Festa.png",
+            "logo": "https://media.pokemoncentral.it/wiki/7/7d/Gran_Festa_logo.png"
         },
         {
             "id": "CES",
@@ -183,8 +183,8 @@
             "language": "it",
             "cardCount": 183,
             "yellowAAlternateCardCount": 4,
-            "logo": "https://media.pokemoncentral.it/wiki/e/e7/Logo_Tempesta_Astrale.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/3/3b/SimboloSetTempesta_Astrale.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/3/3b/SimboloSetTempesta_Astrale.png",
+            "logo": "https://media.pokemoncentral.it/wiki/b/be/Tempesta_Astrale_logo.png"
         },
         {
             "id": "CG",
@@ -193,8 +193,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 100,
-            "logo": "https://media.pokemoncentral.it/wiki/0/05/Logo_EX_Guardiani_dei_Cristalli.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/8/8f/SimboloSetEX_Guardiani_dei_Cristalli.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/8/8f/SimboloSetEX_Guardiani_dei_Cristalli.png",
+            "logo": "https://media.pokemoncentral.it/wiki/5/57/EX_Guardiani_dei_Cristalli_logo.png"
         },
         {
             "id": "CIN",
@@ -204,8 +204,8 @@
             "language": "it",
             "cardCount": 124,
             "yellowAAlternateCardCount": 2,
-            "logo": "https://media.pokemoncentral.it/wiki/d/d6/Logo_Invasione_Scarlatta.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/71/SimboloSetInvasione_Scarlatta.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/71/SimboloSetInvasione_Scarlatta.png",
+            "logo": "https://media.pokemoncentral.it/wiki/d/d2/Invasione_Scarlatta_logo.png"
         },
         {
             "id": "CL",
@@ -214,8 +214,8 @@
             "month": 4,
             "language": "it",
             "cardCount": 106,
-            "logo": "https://media.pokemoncentral.it/wiki/6/65/Logo_Richiamo_delle_Leggende.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/4/49/SimboloSetRichiamo_delle_Leggende.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/4/49/SimboloSetRichiamo_delle_Leggende.png",
+            "logo": "https://media.pokemoncentral.it/wiki/3/34/Richiamo_delle_Leggende_logo.png"
         },
         {
             "id": "CPA",
@@ -224,8 +224,8 @@
             "month": 9,
             "language": "it",
             "cardCount": 80,
-            "logo": "https://media.pokemoncentral.it/wiki/f/f2/Logo_Futuri_Campioni.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/6/6e/SimboloSetFuturi_Campioni.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/6/6e/SimboloSetFuturi_Campioni.png",
+            "logo": "https://media.pokemoncentral.it/wiki/6/63/Futuri_Campioni_logo.png"
         },
         {
             "id": "CRE",
@@ -234,8 +234,8 @@
             "month": 6,
             "language": "it",
             "cardCount": 233,
-            "logo": "https://media.pokemoncentral.it/wiki/5/58/Logo_Regno_Glaciale.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/90/SimboloSetRegno_Glaciale.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/90/SimboloSetRegno_Glaciale.png",
+            "logo": "https://media.pokemoncentral.it/wiki/6/68/Regno_Glaciale_logo.png"
         },
         {
             "id": "CRI",
@@ -244,8 +244,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 122,
-            "logo": "https://media.pokemoncentral.it/wiki/d/d3/Logo_Caos_Nascente.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/22/SimboloSetCaos_Nascente.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/22/SimboloSetCaos_Nascente.png",
+            "logo": "https://media.pokemoncentral.it/wiki/3/3a/Caos_Nascente_logo.png"
         },
         {
             "id": "CRZ",
@@ -254,8 +254,8 @@
             "month": 1,
             "language": "it",
             "cardCount": 230,
-            "logo": "https://media.pokemoncentral.it/wiki/8/81/Logo_Zenit_Regale.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/1/16/SimboloSetZenit_Regale.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/1/16/SimboloSetZenit_Regale.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/89/Zenit_Regale_logo.png"
         },
         {
             "id": "DAA",
@@ -264,8 +264,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 201,
-            "logo": "https://media.pokemoncentral.it/wiki/6/64/Logo_Fiamme_Oscure.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/1/1b/SimboloSetFiamme_Oscure.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/1/1b/SimboloSetFiamme_Oscure.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/88/Fiamme_Oscure_logo.png"
         },
         {
             "id": "DCR",
@@ -274,8 +274,8 @@
             "month": 3,
             "language": "it",
             "cardCount": 34,
-            "logo": "https://media.pokemoncentral.it/wiki/1/19/Logo_Doppio_Scontro_EN.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/c/c5/SimboloSetDoppio_Scontro.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/c/c5/SimboloSetDoppio_Scontro.png",
+            "logo": null
         },
         {
             "id": "DET",
@@ -284,8 +284,8 @@
             "month": 3,
             "language": "it",
             "cardCount": 18,
-            "logo": "https://media.pokemoncentral.it/wiki/7/77/Detective_Pikachu_logo_film.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/22/SimboloSetDetective_Pikachu.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/22/SimboloSetDetective_Pikachu.png",
+            "logo": "https://media.pokemoncentral.it/wiki/f/f7/Detective_Pikachu_logo.png"
         },
         {
             "id": "DEX",
@@ -294,8 +294,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 111,
-            "logo": "https://media.pokemoncentral.it/wiki/0/03/Logo_Esploratori_delle_Tenebre.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/4/4a/SimboloSetEsploratori_delle_Tenebre.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/4/4a/SimboloSetEsploratori_delle_Tenebre.png",
+            "logo": "https://media.pokemoncentral.it/wiki/a/a8/Esploratori_delle_Tenebre_logo.png"
         },
         {
             "id": "DF",
@@ -304,8 +304,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 101,
-            "logo": "https://media.pokemoncentral.it/wiki/b/b8/Logo_EX_L%27Isola_dei_Draghi.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/3/36/SimboloSetEX_L%27Isola_dei_Draghi.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/3/36/SimboloSetEX_L%27Isola_dei_Draghi.png",
+            "logo": "https://media.pokemoncentral.it/wiki/7/7a/EX_L%27Isola_dei_Draghi_logo.png"
         },
         {
             "id": "DLR",
@@ -314,8 +314,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 141,
-            "logo": "https://media.pokemoncentral.it/wiki/a/a7/Logo_Dominio_Delta.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/95/SimboloSetDominio_Delta.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/95/SimboloSetDominio_Delta.png",
+            "logo": "https://media.pokemoncentral.it/wiki/c/c4/Dominio_Delta_logo.png"
         },
         {
             "id": "DP",
@@ -324,8 +324,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 130,
-            "logo": "https://media.pokemoncentral.it/wiki/1/15/Logo_Diamante_%26_Perla.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/1/1b/SimboloSetDiamante_%26_Perla.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/1/1b/SimboloSetDiamante_%26_Perla.png",
+            "logo": "https://media.pokemoncentral.it/wiki/6/6a/Diamante_%26_Perla_logo.png"
         },
         {
             "id": "DR",
@@ -334,8 +334,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 100,
-            "logo": "https://media.pokemoncentral.it/wiki/8/80/Logo_EX_Drago.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/a/af/SimboloSetEX_Drago.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/af/SimboloSetEX_Drago.png",
+            "logo": "https://media.pokemoncentral.it/wiki/a/ab/EX_Drago_logo.png"
         },
         {
             "id": "DRI",
@@ -344,8 +344,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 244,
-            "logo": "https://media.pokemoncentral.it/wiki/0/0e/Logo_Rivali_Predestinati.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/a/a8/SimboloSetRivali_Predestinati.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/a8/SimboloSetRivali_Predestinati.png",
+            "logo": "https://media.pokemoncentral.it/wiki/5/5c/Rivali_Predestinati_logo.png"
         },
         {
             "id": "DRM",
@@ -355,8 +355,8 @@
             "language": "it",
             "cardCount": 78,
             "yellowAAlternateCardCount": 2,
-            "logo": "https://media.pokemoncentral.it/wiki/7/7a/Logo_Trionfo_dei_Draghi.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/79/SimboloSetTrionfo_dei_Draghi.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/79/SimboloSetTrionfo_dei_Draghi.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/80/Trionfo_dei_Draghi_logo.png"
         },
         {
             "id": "DRV",
@@ -365,8 +365,8 @@
             "month": 10,
             "language": "it",
             "cardCount": 21,
-            "logo": "https://media.pokemoncentral.it/wiki/b/bd/Logo_Tesoro_dei_Draghi.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/c/c7/SimboloSetTesoro_dei_Draghi.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/c/c7/SimboloSetTesoro_dei_Draghi.png",
+            "logo": "https://media.pokemoncentral.it/wiki/6/61/Tesoro_dei_Draghi_logo.png"
         },
         {
             "id": "DRX",
@@ -375,8 +375,8 @@
             "month": 10,
             "language": "it",
             "cardCount": 128,
-            "logo": "https://media.pokemoncentral.it/wiki/3/3d/Logo_Stirpe_dei_Draghi.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/6/65/SimboloSetStirpe_dei_Draghi.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/6/65/SimboloSetStirpe_dei_Draghi.png",
+            "logo": "https://media.pokemoncentral.it/wiki/d/d5/Stirpe_dei_Draghi_logo.png"
         },
         {
             "id": "DS",
@@ -385,8 +385,8 @@
             "month": 10,
             "language": "it",
             "cardCount": 114,
-            "logo": "https://media.pokemoncentral.it/wiki/6/6f/Logo_EX_Specie_Delta.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/f/ff/SimboloSetEX_Specie_Delta.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/f/ff/SimboloSetEX_Specie_Delta.png",
+            "logo": "https://media.pokemoncentral.it/wiki/b/b0/EX_Specie_Delta_logo.png"
         },
         {
             "id": "DX",
@@ -395,8 +395,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 108,
-            "logo": "https://media.pokemoncentral.it/wiki/0/05/Logo_EX_Deoxys.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/c/c7/SimboloSetEX_Deoxys.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/c/c7/SimboloSetEX_Deoxys.png",
+            "logo": "https://media.pokemoncentral.it/wiki/6/63/EX_Deoxys_logo.png"
         },
         {
             "id": "EM",
@@ -405,8 +405,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 107,
-            "logo": "https://media.pokemoncentral.it/wiki/1/18/Logo_EX_Smeraldo.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/d/d6/SimboloSetEX_Smeraldo.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/d/d6/SimboloSetEX_Smeraldo.png",
+            "logo": "https://media.pokemoncentral.it/wiki/b/b9/EX_Smeraldo_logo.png"
         },
         {
             "id": "EPO",
@@ -415,8 +415,8 @@
             "month": 9,
             "language": "it",
             "cardCount": 98,
-            "logo": "https://media.pokemoncentral.it/wiki/a/ae/Logo_Nuove_Forze.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/5/52/SimboloSetNuove_Forze.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/52/SimboloSetNuove_Forze.png",
+            "logo": "https://media.pokemoncentral.it/wiki/1/13/Nuove_Forze_logo.png"
         },
         {
             "id": "EVO",
@@ -425,8 +425,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 113,
-            "logo": "https://media.pokemoncentral.it/wiki/1/1d/Logo_Evoluzioni.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/95/SimboloSetEvoluzioni.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/95/SimboloSetEvoluzioni.png",
+            "logo": "https://media.pokemoncentral.it/wiki/c/c2/Evoluzioni_logo.png"
         },
         {
             "id": "EVS",
@@ -435,8 +435,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 237,
-            "logo": "https://media.pokemoncentral.it/wiki/b/bb/Logo_Evoluzioni_Eteree.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/29/SimboloSetEvoluzioni_Eteree.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/29/SimboloSetEvoluzioni_Eteree.png",
+            "logo": "https://media.pokemoncentral.it/wiki/d/d2/Evoluzioni_Eteree_logo.png"
         },
         {
             "id": "EX",
@@ -445,8 +445,8 @@
             "month": 9,
             "language": "it",
             "cardCount": 165,
-            "logo": "https://media.pokemoncentral.it/wiki/a/a0/Logo_Expedition.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/27/SimboloSetExpedition.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/27/SimboloSetExpedition.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/7/77/Expedition_logo.png"
         },
         {
             "id": "FCO",
@@ -456,8 +456,8 @@
             "language": "it",
             "cardCount": 125,
             "yellowAAlternateCardCount": 4,
-            "logo": "https://media.pokemoncentral.it/wiki/4/46/Logo_Destini_Incrociati.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/6/67/SimboloSetDestini_Incrociati.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/6/67/SimboloSetDestini_Incrociati.png",
+            "logo": "https://media.pokemoncentral.it/wiki/1/13/Destini_Incrociati_logo.png"
         },
         {
             "id": "FFI",
@@ -467,8 +467,8 @@
             "language": "it",
             "cardCount": 113,
             "yellowAAlternateCardCount": 1,
-            "logo": "https://media.pokemoncentral.it/wiki/3/39/Logo_Colpi_Furiosi.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/5/51/SimboloSetColpi_Furiosi.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/51/SimboloSetColpi_Furiosi.png",
+            "logo": "https://media.pokemoncentral.it/wiki/3/36/Colpi_Furiosi_logo.png"
         },
         {
             "id": "FG",
@@ -477,8 +477,8 @@
             "month": 9,
             "language": "it",
             "cardCount": 116,
-            "logo": "https://media.pokemoncentral.it/wiki/c/c6/Logo_EX_RossoFuoco_e_VerdeFoglia.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/20/SimboloSetEX_RossoFuoco_%26_VerdeFoglia.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/20/SimboloSetEX_RossoFuoco_%26_VerdeFoglia.png",
+            "logo": "https://media.pokemoncentral.it/wiki/b/bc/EX_RossoFuoco_e_VerdeFoglia_logo.png"
         },
         {
             "id": "FLF",
@@ -488,8 +488,8 @@
             "language": "it",
             "cardCount": 109,
             "yellowAAlternateCardCount": 1,
-            "logo": "https://media.pokemoncentral.it/wiki/0/0b/Logo_Fuoco_Infernale.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/d/da/SimboloSetFuoco_Infernale.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/d/da/SimboloSetFuoco_Infernale.png",
+            "logo": "https://media.pokemoncentral.it/wiki/3/35/Fuoco_Infernale_logo.png"
         },
         {
             "id": "FLI",
@@ -499,8 +499,8 @@
             "language": "it",
             "cardCount": 146,
             "yellowAAlternateCardCount": 4,
-            "logo": "https://media.pokemoncentral.it/wiki/d/d4/Logo_Apocalisse_di_Luce.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/1/1e/SimboloSetApocalisse_di_Luce.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/1/1e/SimboloSetApocalisse_di_Luce.png",
+            "logo": "https://media.pokemoncentral.it/wiki/5/5d/Apocalisse_di_Luce_logo.png"
         },
         {
             "id": "FO",
@@ -509,8 +509,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 62,
-            "logo": "https://media.pokemoncentral.it/wiki/d/d8/Logo_Fossil.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/5/5e/SimboloSetFossil.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/5e/SimboloSetFossil.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/c/ce/Fossil_logo.png"
         },
         {
             "id": "FST",
@@ -519,8 +519,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 284,
-            "logo": "https://media.pokemoncentral.it/wiki/b/b7/Logo_Colpo_Fusione.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/93/SimboloSetColpo_Fusione.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/93/SimboloSetColpo_Fusione.png",
+            "logo": "https://media.pokemoncentral.it/wiki/d/d7/Colpo_Fusione_logo.png"
         },
         {
             "id": "G1",
@@ -529,8 +529,8 @@
             "month": 8,
             "language": "en",
             "cardCount": 132,
-            "logo": "https://media.pokemoncentral.it/wiki/3/3b/Logo_Gym_Heroes.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/74/SimboloSetGym_Heroes.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/74/SimboloSetGym_Heroes.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/b/b2/Gym_Heroes_logo.png"
         },
         {
             "id": "G2",
@@ -539,8 +539,8 @@
             "month": 10,
             "language": "en",
             "cardCount": 132,
-            "logo": "https://media.pokemoncentral.it/wiki/3/3e/Logo_Gym_Challenge.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/f/f7/SimboloSetGym_Challenge.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/f/f7/SimboloSetGym_Challenge.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/9/99/Gym_Challenge_logo.png"
         },
         {
             "id": "GE",
@@ -549,8 +549,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 106,
-            "logo": "https://media.pokemoncentral.it/wiki/7/73/Logo_Incontri_Leggendari.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/f/fc/SimboloSetIncontri_Leggendari.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/f/fc/SimboloSetIncontri_Leggendari.png",
+            "logo": "https://media.pokemoncentral.it/wiki/5/5f/Incontri_Leggendari_logo.png"
         },
         {
             "id": "GEN",
@@ -560,8 +560,8 @@
             "language": "it",
             "cardCount": 115,
             "yellowAAlternateCardCount": 2,
-            "logo": "https://media.pokemoncentral.it/wiki/8/89/Logo_Generazioni.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/a/a3/SimboloSetGenerazioni.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/a3/SimboloSetGenerazioni.png",
+            "logo": "https://media.pokemoncentral.it/wiki/e/e2/Generazioni_logo.png"
         },
         {
             "id": "GRI",
@@ -571,8 +571,8 @@
             "language": "it",
             "cardCount": 169,
             "yellowAAlternateCardCount": 11,
-            "logo": "https://media.pokemoncentral.it/wiki/d/d7/Logo_Guardiani_Nascenti.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/98/SimboloSetGuardiani_Nascenti.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/98/SimboloSetGuardiani_Nascenti.png",
+            "logo": "https://media.pokemoncentral.it/wiki/b/be/Guardiani_Nascenti_logo.png"
         },
         {
             "id": "HIF",
@@ -581,8 +581,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 163,
-            "logo": "https://media.pokemoncentral.it/wiki/f/f1/Logo_Destino_Sfuggente.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/f/f8/SimboloSetDestino_Sfuggente.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/f/f8/SimboloSetDestino_Sfuggente.png",
+            "logo": "https://media.pokemoncentral.it/wiki/4/40/Destino_Sfuggente_logo.png"
         },
         {
             "id": "HL",
@@ -591,8 +591,8 @@
             "month": 6,
             "language": "it",
             "cardCount": 102,
-            "logo": "https://media.pokemoncentral.it/wiki/2/20/Logo_EX_Leggende_Nascoste.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/0/08/SimboloSetEX_Leggende_Nascoste.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/0/08/SimboloSetEX_Leggende_Nascoste.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/8e/EX_Leggende_Nascoste_logo.png"
         },
         {
             "id": "HP",
@@ -601,8 +601,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 111,
-            "logo": "https://media.pokemoncentral.it/wiki/1/1a/Logo_EX_Fantasmi_di_Holon.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/1/1e/SimboloSetEX_Fantasmi_di_Holon.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/1/1e/SimboloSetEX_Fantasmi_di_Holon.png",
+            "logo": "https://media.pokemoncentral.it/wiki/e/e9/EX_Fantasmi_di_Holon_logo.png"
         },
         {
             "id": "HS",
@@ -611,8 +611,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 124,
-            "logo": "https://media.pokemoncentral.it/wiki/a/a8/Logo_HeartGold_%26_SoulSilver.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/4/47/SimboloSetHeartGold_%26_SoulSilver.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/4/47/SimboloSetHeartGold_%26_SoulSilver.png",
+            "logo": "https://media.pokemoncentral.it/wiki/9/97/HeartGold_%26_SoulSilver_logo.png"
         },
         {
             "id": "JTG",
@@ -621,8 +621,8 @@
             "month": 3,
             "language": "it",
             "cardCount": 190,
-            "logo": "https://media.pokemoncentral.it/wiki/a/af/Logo_Avventure_Insieme.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/92/SimboloSetAvventure_Insieme.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/92/SimboloSetAvventure_Insieme.png",
+            "logo": "https://media.pokemoncentral.it/wiki/9/9d/Avventure_Insieme_logo.png"
         },
         {
             "id": "JU",
@@ -631,8 +631,8 @@
             "month": 7,
             "language": "it",
             "cardCount": 64,
-            "logo": "https://media.pokemoncentral.it/wiki/5/52/Logo_Jungle.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/3/36/SimboloSetJungle.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/3/36/SimboloSetJungle.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/d/da/Jungle_logo.png"
         },
         {
             "id": "KSS",
@@ -641,8 +641,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 39,
-            "logo": "https://media.pokemoncentral.it/wiki/2/2f/Logo_Benvenuti_a_Kalos.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/b/bc/SimboloSetBenvenuti_a_Kalos.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/b/bc/SimboloSetBenvenuti_a_Kalos.png",
+            "logo": "https://media.pokemoncentral.it/wiki/e/e0/Benvenuti_a_Kalos_logo.png"
         },
         {
             "id": "LA",
@@ -651,8 +651,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 146,
-            "logo": "https://media.pokemoncentral.it/wiki/0/04/Logo_Il_Risveglio_dei_Miti.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/5/50/SimboloSetIl_Risveglio_dei_Miti.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/50/SimboloSetIl_Risveglio_dei_Miti.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/8d/Il_Risveglio_dei_Miti_logo.png"
         },
         {
             "id": "LM",
@@ -661,8 +661,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 93,
-            "logo": "https://media.pokemoncentral.it/wiki/7/7b/Logo_EX_La_Leggenda_di_Mew.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/f/fc/SimboloSetEX_La_Leggenda_di_Mew.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/f/fc/SimboloSetEX_La_Leggenda_di_Mew.png",
+            "logo": "https://media.pokemoncentral.it/wiki/f/fc/EX_La_Leggenda_di_Mew_logo.png"
         },
         {
             "id": "LOR",
@@ -671,8 +671,8 @@
             "month": 9,
             "language": "it",
             "cardCount": 247,
-            "logo": "https://media.pokemoncentral.it/wiki/d/df/Logo_Origine_Perduta.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/8/87/SimboloSetOrigine_Perduta.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/8/87/SimboloSetOrigine_Perduta.png",
+            "logo": "https://media.pokemoncentral.it/wiki/7/78/Origine_Perduta_logo.png"
         },
         {
             "id": "LOT",
@@ -682,8 +682,8 @@
             "language": "it",
             "cardCount": 236,
             "yellowAAlternateCardCount": 4,
-            "logo": "https://media.pokemoncentral.it/wiki/1/18/Logo_Tuoni_Perduti.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/0/03/SimboloSetTuoni_Perduti.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/0/03/SimboloSetTuoni_Perduti.png",
+            "logo": "https://media.pokemoncentral.it/wiki/c/c9/Tuoni_Perduti_logo.png"
         },
         {
             "id": "LTR",
@@ -692,8 +692,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 140,
-            "logo": "https://media.pokemoncentral.it/wiki/d/d1/Logo_Tesori_Leggendari.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/b/b7/SimboloSetTesori_Leggendari.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/b/b7/SimboloSetTesori_Leggendari.png",
+            "logo": "https://media.pokemoncentral.it/wiki/5/5a/Tesori_Leggendari_logo.png"
         },
         {
             "id": "MA",
@@ -702,8 +702,8 @@
             "month": 3,
             "language": "it",
             "cardCount": 97,
-            "logo": "https://media.pokemoncentral.it/wiki/2/25/Logo_EX_Team_Magma_vs_Team_Idro_EN.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/d/df/SimboloSetEX_Team_Magma_vs_Team_Idro.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/d/df/SimboloSetEX_Team_Magma_vs_Team_Idro.png",
+            "logo": null
         },
         {
             "id": "MD",
@@ -712,8 +712,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 100,
-            "logo": "https://media.pokemoncentral.it/wiki/a/af/Logo_Alba_Suprema.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/98/SimboloSetAlba_Suprema.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/98/SimboloSetAlba_Suprema.png",
+            "logo": "https://media.pokemoncentral.it/wiki/6/64/Alba_Suprema_logo.png"
         },
         {
             "id": "MEG",
@@ -722,8 +722,8 @@
             "month": 10,
             "language": "it",
             "cardCount": 188,
-            "logo": "https://media.pokemoncentral.it/wiki/e/ef/Logo_Megaevoluzione.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/4/48/SimboloSetMegaevoluzione.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/4/48/SimboloSetMegaevoluzione.png",
+            "logo": "https://media.pokemoncentral.it/wiki/5/50/Megaevoluzione_logo.png"
         },
         {
             "id": "MEW",
@@ -732,8 +732,8 @@
             "month": 9,
             "language": "it",
             "cardCount": 207,
-            "logo": "https://media.pokemoncentral.it/wiki/9/92/Logo_151.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/9e/SimboloSet151.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/9e/SimboloSet151.png",
+            "logo": "https://media.pokemoncentral.it/wiki/5/57/151_logo.png"
         },
         {
             "id": "MT",
@@ -742,8 +742,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 124,
-            "logo": "https://media.pokemoncentral.it/wiki/2/2f/Logo_Tesori_Misteriosi.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/8/80/SimboloSetTesori_Misteriosi.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/8/80/SimboloSetTesori_Misteriosi.png",
+            "logo": "https://media.pokemoncentral.it/wiki/c/c2/Tesori_Misteriosi_logo.png"
         },
         {
             "id": "N1",
@@ -752,8 +752,8 @@
             "month": 6,
             "language": "it",
             "cardCount": 111,
-            "logo": "https://media.pokemoncentral.it/wiki/4/47/Logo_Neo_Genesis.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/74/SimboloSetNeo_Genesis.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/74/SimboloSetNeo_Genesis.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/8/88/Neo_Genesis_logo.png"
         },
         {
             "id": "N2",
@@ -762,8 +762,8 @@
             "month": 6,
             "language": "it",
             "cardCount": 75,
-            "logo": "https://media.pokemoncentral.it/wiki/5/53/Logo_Neo_Discovery.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/e/e4/SimboloSetNeo_Discovery.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/e/e4/SimboloSetNeo_Discovery.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/1/15/Neo_Discovery_logo.png"
         },
         {
             "id": "N3",
@@ -772,8 +772,8 @@
             "month": 10,
             "language": "it",
             "cardCount": 66,
-            "logo": "https://media.pokemoncentral.it/wiki/3/35/Logo_Neo_Revelation.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/2c/SimboloSetNeo_Revelation.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/2c/SimboloSetNeo_Revelation.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/8/8f/Neo_Revelation_logo.png"
         },
         {
             "id": "N4",
@@ -782,8 +782,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 113,
-            "logo": "https://media.pokemoncentral.it/wiki/d/d9/Logo_Neo_Destiny.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/5/51/SimboloSetNeo_Destiny.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/51/SimboloSetNeo_Destiny.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/5/5d/Neo_Destiny_logo.png"
         },
         {
             "id": "NVI",
@@ -792,8 +792,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 102,
-            "logo": "https://media.pokemoncentral.it/wiki/9/92/Logo_Vittorie_Regali.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/a/a7/SimboloSetVittorie_Regali.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/a7/SimboloSetVittorie_Regali.png",
+            "logo": "https://media.pokemoncentral.it/wiki/d/d9/Vittorie_Regali_logo.png"
         },
         {
             "id": "NXD",
@@ -802,8 +802,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 103,
-            "logo": "https://media.pokemoncentral.it/wiki/c/cf/Logo_Destini_Futuri.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/c/cd/SimboloSetDestini_Futuri.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/c/cd/SimboloSetDestini_Futuri.png",
+            "logo": "https://media.pokemoncentral.it/wiki/f/fd/Destini_Futuri_logo.png"
         },
         {
             "id": "OBF",
@@ -812,8 +812,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 230,
-            "logo": "https://media.pokemoncentral.it/wiki/c/c6/Logo_Ossidiana_Infuocata.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/99/SimboloSetOssidiana_Infuocata.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/99/SimboloSetOssidiana_Infuocata.png",
+            "logo": "https://media.pokemoncentral.it/wiki/0/0f/Ossidiana_Infuocata_logo.png"
         },
         {
             "id": "PAF",
@@ -822,8 +822,8 @@
             "month": 1,
             "language": "it",
             "cardCount": 245,
-            "logo": "https://media.pokemoncentral.it/wiki/2/28/Logo_Destino_di_Paldea.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/4/4f/SimboloSetDestino_di_Paldea.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/4/4f/SimboloSetDestino_di_Paldea.png",
+            "logo": "https://media.pokemoncentral.it/wiki/1/1e/Destino_di_Paldea_logo.png"
         },
         {
             "id": "PAL",
@@ -832,8 +832,8 @@
             "month": 6,
             "language": "it",
             "cardCount": 279,
-            "logo": "https://media.pokemoncentral.it/wiki/9/9f/Logo_Evoluzioni_a_Paldea.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/8/86/SimboloSetEvoluzioni_a_Paldea.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/8/86/SimboloSetEvoluzioni_a_Paldea.png",
+            "logo": "https://media.pokemoncentral.it/wiki/a/a6/Evoluzioni_a_Paldea_logo.png"
         },
         {
             "id": "PAR",
@@ -842,8 +842,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 266,
-            "logo": "https://media.pokemoncentral.it/wiki/1/12/Logo_Paradosso_Temporale.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/5/54/SimboloSetParadosso_Temporale.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/54/SimboloSetParadosso_Temporale.png",
+            "logo": "https://media.pokemoncentral.it/wiki/b/bf/Paradosso_Temporale_logo.png"
         },
         {
             "id": "PBL",
@@ -852,8 +852,8 @@
             "month": 7,
             "language": "it",
             "cardCount": 120,
-            "logo": "https://media.pokemoncentral.it/wiki/b/b5/Logo_Buio_Pesto.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/e/e7/SimboloSetBuio_Pesto.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/e/e7/SimboloSetBuio_Pesto.png",
+            "logo": "https://media.pokemoncentral.it/wiki/0/04/Buio_Pesto_logo.png"
         },
         {
             "id": "PFL",
@@ -862,8 +862,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 130,
-            "logo": "https://media.pokemoncentral.it/wiki/1/15/Logo_Fiamme_Spettrali.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/d/d3/SimboloSetFiamme_Spettrali.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/d/d3/SimboloSetFiamme_Spettrali.png",
+            "logo": "https://media.pokemoncentral.it/wiki/f/fe/Fiamme_Spettrali_logo.png"
         },
         {
             "id": "PGO",
@@ -872,8 +872,8 @@
             "month": 7,
             "language": "it",
             "cardCount": 88,
-            "logo": "https://media.pokemoncentral.it/wiki/3/3d/Pokemon_Go_Logo.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/4/4d/SimboloSetPok%C3%A9mon_GO.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/4/4d/SimboloSetPok%C3%A9mon_GO.png",
+            "logo": "https://media.pokemoncentral.it/wiki/3/3d/Pokemon_Go_Logo.png"
         },
         {
             "id": "PHF",
@@ -883,8 +883,8 @@
             "language": "it",
             "cardCount": 122,
             "yellowAAlternateCardCount": 2,
-            "logo": "https://media.pokemoncentral.it/wiki/0/02/Logo_Forze_Spettrali.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/71/SimboloSetForze_Spettrali.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/71/SimboloSetForze_Spettrali.png",
+            "logo": "https://media.pokemoncentral.it/wiki/3/3b/Forze_Spettrali_logo.png"
         },
         {
             "id": "PK",
@@ -893,8 +893,8 @@
             "month": 2,
             "language": "en",
             "cardCount": 108,
-            "logo": "https://media.pokemoncentral.it/wiki/7/71/Logo_EX_Power_Keepers.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/a/a6/SimboloSetEX_Power_Keepers.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/a6/SimboloSetEX_Power_Keepers.png",
+            "logo": "https://media.pokemoncentral.it/wiki/d/df/EX_Power_Keepers_logo.png"
         },
         {
             "id": "PL",
@@ -903,8 +903,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 133,
-            "logo": "https://media.pokemoncentral.it/wiki/0/0c/Logo_Platino.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/29/SimboloSetPlatino.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/29/SimboloSetPlatino.png",
+            "logo": "https://media.pokemoncentral.it/wiki/a/ad/Platino_logo.png"
         },
         {
             "id": "PLB",
@@ -913,8 +913,8 @@
             "month": 10,
             "language": "it",
             "cardCount": 105,
-            "logo": "https://media.pokemoncentral.it/wiki/c/cd/Logo_Esplosione_Plasma.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/d/d9/SimboloSetEsplosione_Plasma.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/d/d9/SimboloSetEsplosione_Plasma.png",
+            "logo": "https://media.pokemoncentral.it/wiki/7/70/Esplosione_Plasma_logo.png"
         },
         {
             "id": "PLF",
@@ -923,8 +923,8 @@
             "month": 7,
             "language": "it",
             "cardCount": 122,
-            "logo": "https://media.pokemoncentral.it/wiki/a/a7/Logo_Glaciazione_Plasma.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/a/a0/SimboloSetGlaciazione_Plasma.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/a0/SimboloSetGlaciazione_Plasma.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/8e/Glaciazione_Plasma_logo.png"
         },
         {
             "id": "PLS",
@@ -933,8 +933,8 @@
             "month": 4,
             "language": "it",
             "cardCount": 138,
-            "logo": "https://media.pokemoncentral.it/wiki/f/f2/Logo_Uragano_Plasma.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/6/6b/SimboloSetUragano_Plasma.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/6/6b/SimboloSetUragano_Plasma.png",
+            "logo": "https://media.pokemoncentral.it/wiki/a/a4/Uragano_Plasma_logo.png"
         },
         {
             "id": "POR",
@@ -943,8 +943,8 @@
             "month": 3,
             "language": "it",
             "cardCount": 124,
-            "logo": "https://media.pokemoncentral.it/wiki/b/b6/Logo_Equilibrio_Perfetto.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/6/64/SimboloSetEquilibrio_Perfetto.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/6/64/SimboloSetEquilibrio_Perfetto.png",
+            "logo": "https://media.pokemoncentral.it/wiki/c/c8/Equilibrio_Perfetto_logo.png"
         },
         {
             "id": "PRC",
@@ -953,8 +953,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 164,
-            "logo": "https://media.pokemoncentral.it/wiki/3/39/Logo_Scontro_Primordiale.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/71/SimboloSetScontro_Primordiale.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/71/SimboloSetScontro_Primordiale.png",
+            "logo": "https://media.pokemoncentral.it/wiki/2/24/Scontro_Primordiale_logo.png"
         },
         {
             "id": "PRE",
@@ -963,8 +963,8 @@
             "month": 1,
             "language": "it",
             "cardCount": 180,
-            "logo": "https://media.pokemoncentral.it/wiki/1/1d/Logo_Evoluzioni_Prismatiche.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/e/ec/SimboloSetEvoluzioni_Prismatiche.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/e/ec/SimboloSetEvoluzioni_Prismatiche.png",
+            "logo": "https://media.pokemoncentral.it/wiki/4/47/Evoluzioni_Prismatiche_logo.png"
         },
         {
             "id": "RCL",
@@ -973,8 +973,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 209,
-            "logo": "https://media.pokemoncentral.it/wiki/7/76/Logo_Fragore_Ribelle.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/6/62/SimboloSetFragore_Ribelle.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/6/62/SimboloSetFragore_Ribelle.png",
+            "logo": "https://media.pokemoncentral.it/wiki/4/4c/Fragore_Ribelle_logo.png"
         },
         {
             "id": "ROS",
@@ -984,8 +984,8 @@
             "language": "it",
             "cardCount": 110,
             "yellowAAlternateCardCount": 2,
-            "logo": "https://media.pokemoncentral.it/wiki/1/1c/Logo_Furie_Volanti.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/0/0c/SimboloSetFurie_Volanti.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/0/0c/SimboloSetFurie_Volanti.png",
+            "logo": "https://media.pokemoncentral.it/wiki/0/01/Furie_Volanti_logo.png"
         },
         {
             "id": "RR",
@@ -994,8 +994,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 120,
-            "logo": "https://media.pokemoncentral.it/wiki/a/a6/Logo_L%27Ascesa_dei_Rivali.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/8/8a/SimboloSetL%27Ascesa_dei_Rivali.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/8/8a/SimboloSetL%27Ascesa_dei_Rivali.png",
+            "logo": "https://media.pokemoncentral.it/wiki/1/14/L%27Ascesa_dei_Rivali_logo.png"
         },
         {
             "id": "RS",
@@ -1004,8 +1004,8 @@
             "month": 7,
             "language": "it",
             "cardCount": 109,
-            "logo": "https://media.pokemoncentral.it/wiki/9/94/Logo_EX_Rubino_%26_Zaffiro.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/7f/SimboloSetEX_Rubino_%26_Zaffiro.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/7f/SimboloSetEX_Rubino_%26_Zaffiro.png",
+            "logo": "https://media.pokemoncentral.it/wiki/a/a4/EX_Rubino_%26_Zaffiro_logo.png"
         },
         {
             "id": "SCR",
@@ -1014,8 +1014,8 @@
             "month": 9,
             "language": "it",
             "cardCount": 175,
-            "logo": "https://media.pokemoncentral.it/wiki/e/ed/Logo_Corona_Astrale.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/7d/SimboloSetCorona_Astrale.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/7d/SimboloSetCorona_Astrale.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/8c/Corona_Astrale_logo.png"
         },
         {
             "id": "SF",
@@ -1024,8 +1024,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 106,
-            "logo": "https://media.pokemoncentral.it/wiki/8/8b/Logo_Fronte_di_Tempesta.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/9/9b/SimboloSetFronte_di_Tempesta.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/9b/SimboloSetFronte_di_Tempesta.png",
+            "logo": "https://media.pokemoncentral.it/wiki/a/a8/Fronte_di_Tempesta_logo.png"
         },
         {
             "id": "SFA",
@@ -1034,8 +1034,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 99,
-            "logo": "https://media.pokemoncentral.it/wiki/3/37/Logo_Segreto_Fiabesco.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/8/85/SimboloSetSegreto_Fiabesco.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/8/85/SimboloSetSegreto_Fiabesco.png",
+            "logo": "https://media.pokemoncentral.it/wiki/9/97/Segreto_Fiabesco_logo.png"
         },
         {
             "id": "SHF",
@@ -1044,8 +1044,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 195,
-            "logo": "https://media.pokemoncentral.it/wiki/2/2e/Logo_Destino_Splendente.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/8/85/SimboloSetDestino_Splendente.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/8/85/SimboloSetDestino_Splendente.png",
+            "logo": "https://media.pokemoncentral.it/wiki/c/c3/Destino_Splendente_logo.png"
         },
         {
             "id": "SIT",
@@ -1054,8 +1054,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 245,
-            "logo": "https://media.pokemoncentral.it/wiki/4/4d/Logo_Tempesta_Argentata.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/1/15/SimboloSetTempesta_Argentata.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/1/15/SimboloSetTempesta_Argentata.png",
+            "logo": "https://media.pokemoncentral.it/wiki/7/7b/Tempesta_Argentata_logo.png"
         },
         {
             "id": "SK",
@@ -1064,8 +1064,8 @@
             "month": 6,
             "language": "it",
             "cardCount": 182,
-            "logo": "https://media.pokemoncentral.it/wiki/a/a4/Logo_Skyridge.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/0/03/SimboloSetSkyridge.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/0/03/SimboloSetSkyridge.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/4/48/Skyridge_logo.png"
         },
         {
             "id": "SLG",
@@ -1075,8 +1075,8 @@
             "language": "it",
             "cardCount": 78,
             "yellowAAlternateCardCount": 3,
-            "logo": "https://media.pokemoncentral.it/wiki/5/5c/Logo_Leggende_Iridescenti.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/6/68/SimboloSetLeggende_Iridescenti.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/6/68/SimboloSetLeggende_Iridescenti.png",
+            "logo": "https://media.pokemoncentral.it/wiki/f/f1/Leggende_Iridescenti_logo.png"
         },
         {
             "id": "SS",
@@ -1085,8 +1085,8 @@
             "month": 9,
             "language": "it",
             "cardCount": 100,
-            "logo": "https://media.pokemoncentral.it/wiki/f/f7/Logo_EX_Tempesta_di_Sabbia.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/a/a0/SimboloSetEX_Tempesta_di_Sabbia.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/a0/SimboloSetEX_Tempesta_di_Sabbia.png",
+            "logo": "https://media.pokemoncentral.it/wiki/e/e0/EX_Tempesta_di_Sabbia_logo.png"
         },
         {
             "id": "SSH",
@@ -1095,8 +1095,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 216,
-            "logo": "https://media.pokemoncentral.it/wiki/4/44/Logo_Spada_e_Scudo.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/c/cb/SimboloSetSpada_e_Scudo.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/c/cb/SimboloSetSpada_e_Scudo.png",
+            "logo": "https://media.pokemoncentral.it/wiki/e/ea/Spada_e_Scudo_logo.png"
         },
         {
             "id": "SSP",
@@ -1105,8 +1105,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 252,
-            "logo": "https://media.pokemoncentral.it/wiki/1/14/Logo_Scintille_Folgoranti.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/c/c7/SimboloSetScintille_Folgoranti.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/c/c7/SimboloSetScintille_Folgoranti.png",
+            "logo": "https://media.pokemoncentral.it/wiki/1/13/Scintille_Folgoranti_logo.png"
         },
         {
             "id": "STS",
@@ -1115,8 +1115,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 116,
-            "logo": "https://media.pokemoncentral.it/wiki/9/91/Logo_Vapori_Accesi.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/5/50/SimboloSetVapori_Accesi.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/50/SimboloSetVapori_Accesi.png",
+            "logo": "https://media.pokemoncentral.it/wiki/7/76/Vapori_Accesi_logo.png"
         },
         {
             "id": "SUM",
@@ -1126,8 +1126,8 @@
             "language": "it",
             "cardCount": 163,
             "yellowAAlternateCardCount": 1,
-            "logo": "https://media.pokemoncentral.it/wiki/7/78/Logo_Sole_e_Luna.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/8/89/SimboloSetSole_e_Luna.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/8/89/SimboloSetSole_e_Luna.png",
+            "logo": "https://media.pokemoncentral.it/wiki/b/b7/Sole_e_Luna_logo.png"
         },
         {
             "id": "SV",
@@ -1136,8 +1136,8 @@
             "month": 8,
             "language": "en",
             "cardCount": 153,
-            "logo": "https://media.pokemoncentral.it/wiki/8/8d/Logo_Supreme_Victors.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/8/8d/SimboloSetSupreme_Victors.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/8/8d/SimboloSetSupreme_Victors.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/8d/Supreme_Victors_logo.png"
         },
         {
             "id": "SVI",
@@ -1146,8 +1146,8 @@
             "month": 3,
             "language": "it",
             "cardCount": 258,
-            "logo": "https://media.pokemoncentral.it/wiki/1/10/Logo_Scarlatto_e_Violetto.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/e/e1/SimboloSetScarlatto_e_Violetto.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/e/e1/SimboloSetScarlatto_e_Violetto.png",
+            "logo": "https://media.pokemoncentral.it/wiki/9/95/Scarlatto_e_Violetto_logo.png"
         },
         {
             "id": "SW",
@@ -1156,8 +1156,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 132,
-            "logo": "https://media.pokemoncentral.it/wiki/d/d5/Logo_Prodigi_Segreti.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/d/d9/SimboloSetProdigi_Segreti.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/d/d9/SimboloSetProdigi_Segreti.png",
+            "logo": "https://media.pokemoncentral.it/wiki/0/0e/Prodigi_Segreti_logo.png"
         },
         {
             "id": "TEF",
@@ -1166,8 +1166,8 @@
             "month": 3,
             "language": "it",
             "cardCount": 218,
-            "logo": "https://media.pokemoncentral.it/wiki/2/2e/Logo_Cronoforze.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/0/0f/SimboloSetCronoforze.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/0/0f/SimboloSetCronoforze.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/85/Cronoforze_logo.png"
         },
         {
             "id": "TEU",
@@ -1177,8 +1177,8 @@
             "language": "it",
             "cardCount": 196,
             "yellowAAlternateCardCount": 2,
-            "logo": "https://media.pokemoncentral.it/wiki/4/49/Logo_Gioco_di_Squadra.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/6/68/SimboloSetGioco_di_Squadra.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/6/68/SimboloSetGioco_di_Squadra.png",
+            "logo": "https://media.pokemoncentral.it/wiki/6/65/Gioco_di_Squadra_logo.png"
         },
         {
             "id": "TM",
@@ -1187,8 +1187,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 103,
-            "logo": "https://media.pokemoncentral.it/wiki/4/40/Logo_Battaglie_Trionfali.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/e/e6/SimboloSetBattaglie_Trionfali.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/e/e6/SimboloSetBattaglie_Trionfali.png",
+            "logo": "https://media.pokemoncentral.it/wiki/9/91/Battaglie_Trionfali_logo.png"
         },
         {
             "id": "TR",
@@ -1197,8 +1197,8 @@
             "month": 2,
             "language": "it",
             "cardCount": 83,
-            "logo": "https://media.pokemoncentral.it/wiki/0/0d/Logo_Team_Rocket.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/7b/SimboloSetTeam_Rocket.svg"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/7b/SimboloSetTeam_Rocket.svg",
+            "logo": "https://media.pokemoncentral.it/wiki/6/61/Team_Rocket_GCC_logo.png"
         },
         {
             "id": "TRR",
@@ -1207,8 +1207,8 @@
             "month": 11,
             "language": "en",
             "cardCount": 111,
-            "logo": "https://media.pokemoncentral.it/wiki/0/0b/Logo_EX_Team_Rocket_Returns.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/3/32/SimboloSetEX_Team_Rocket_Returns.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/3/32/SimboloSetEX_Team_Rocket_Returns.png",
+            "logo": "https://media.pokemoncentral.it/wiki/c/c2/EX_Team_Rocket_Returns_logo.png"
         },
         {
             "id": "TWM",
@@ -1217,8 +1217,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 226,
-            "logo": "https://media.pokemoncentral.it/wiki/c/ce/Logo_Crepuscolo_Mascherato.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/2f/SimboloSetCrepuscolo_Mascherato.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/2f/SimboloSetCrepuscolo_Mascherato.png",
+            "logo": "https://media.pokemoncentral.it/wiki/1/1c/Crepuscolo_Mascherato_logo.png"
         },
         {
             "id": "UD",
@@ -1227,8 +1227,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 91,
-            "logo": "https://media.pokemoncentral.it/wiki/e/e4/Logo_Senza_Paura.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/a/a2/SimboloSetSenza_Paura.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/a2/SimboloSetSenza_Paura.png",
+            "logo": "https://media.pokemoncentral.it/wiki/1/17/Senza_Paura_logo.png"
         },
         {
             "id": "UF",
@@ -1237,8 +1237,8 @@
             "month": 8,
             "language": "it",
             "cardCount": 145,
-            "logo": "https://media.pokemoncentral.it/wiki/3/37/Logo_EX_Forze_Segrete.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/77/SimboloSetEX_Forze_Segrete.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/77/SimboloSetEX_Forze_Segrete.png",
+            "logo": "https://media.pokemoncentral.it/wiki/8/8f/EX_Forze_Segrete_logo.png"
         },
         {
             "id": "UL",
@@ -1247,8 +1247,8 @@
             "month": 5,
             "language": "it",
             "cardCount": 96,
-            "logo": "https://media.pokemoncentral.it/wiki/4/4a/Logo_Forze_Scatenate.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/29/SimboloSetForze_Scatenate.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/29/SimboloSetForze_Scatenate.png",
+            "logo": "https://media.pokemoncentral.it/wiki/c/c6/Forze_Scatenate_logo.png"
         },
         {
             "id": "UNB",
@@ -1258,8 +1258,8 @@
             "language": "it",
             "cardCount": 234,
             "yellowAAlternateCardCount": 4,
-            "logo": "https://media.pokemoncentral.it/wiki/b/b5/Logo_Legami_Inossidabili.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/74/SimboloSetLegami_Inossidabili.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/74/SimboloSetLegami_Inossidabili.png",
+            "logo": "https://media.pokemoncentral.it/wiki/9/91/Legami_Inossidabili_logo.png"
         },
         {
             "id": "UNM",
@@ -1269,8 +1269,8 @@
             "language": "it",
             "cardCount": 258,
             "yellowAAlternateCardCount": 3,
-            "logo": "https://media.pokemoncentral.it/wiki/a/a9/Logo_Sintonia_Mentale.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/3/33/SimboloSetSintonia_Mentale.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/3/33/SimboloSetSintonia_Mentale.png",
+            "logo": "https://media.pokemoncentral.it/wiki/3/38/Sintonia_Mentale_logo.png"
         },
         {
             "id": "UPR",
@@ -1280,8 +1280,8 @@
             "language": "it",
             "cardCount": 173,
             "yellowAAlternateCardCount": 5,
-            "logo": "https://media.pokemoncentral.it/wiki/b/be/Logo_Ultraprisma.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/7c/SimboloSetUltraprisma.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/7c/SimboloSetUltraprisma.png",
+            "logo": "https://media.pokemoncentral.it/wiki/c/cd/Ultraprisma_logo.png"
         },
         {
             "id": "VIV",
@@ -1290,8 +1290,8 @@
             "month": 11,
             "language": "it",
             "cardCount": 203,
-            "logo": "https://media.pokemoncentral.it/wiki/4/4a/Logo_Voltaggio_Sfolgorante.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/2/2b/SimboloSetVoltaggio_Sfolgorante.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/2b/SimboloSetVoltaggio_Sfolgorante.png",
+            "logo": "https://media.pokemoncentral.it/wiki/6/6e/Voltaggio_Sfolgorante_logo.png"
         },
         {
             "id": "WHT",
@@ -1300,8 +1300,8 @@
             "month": 7,
             "language": "it",
             "cardCount": 173,
-            "logo": "https://media.pokemoncentral.it/wiki/b/bf/Logo_Fuoco_Bianco.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/7/7c/SimboloSetFuoco_Bianco.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/7/7c/SimboloSetFuoco_Bianco.png",
+            "logo": "https://media.pokemoncentral.it/wiki/f/f5/Fuoco_Bianco_logo.png"
         },
         {
             "id": "XY",
@@ -1311,8 +1311,8 @@
             "language": "it",
             "cardCount": 146,
             "additionalCardCount": 1,
-            "logo": "https://media.pokemoncentral.it/wiki/5/52/Logo_XY.png",
-            "symbol": "https://media.pokemoncentral.it/wiki/4/4d/SimboloSetXY.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/4/4d/SimboloSetXY.png",
+            "logo": "https://media.pokemoncentral.it/wiki/6/65/XY_logo.png"
         }
     ],
     "groups": [
@@ -1323,8 +1323,8 @@
             "sortOrder": 5,
             "language": "it",
             "cardCount": 101,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png",
+            "logo": null
         },
         {
             "id": "DPP",
@@ -1333,8 +1333,8 @@
             "sortOrder": 3,
             "language": "it",
             "cardCount": 56,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png",
+            "logo": null
         },
         {
             "id": "HSP",
@@ -1343,8 +1343,8 @@
             "sortOrder": 4,
             "language": "it",
             "cardCount": 25,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png",
+            "logo": null
         },
         {
             "id": "MEE",
@@ -1353,8 +1353,8 @@
             "sortOrder": 2,
             "language": "it",
             "cardCount": 16,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/6/66/SimboloSetEnergie_base_MEE.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/6/66/SimboloSetEnergie_base_MEE.png",
+            "logo": null
         },
         {
             "id": "MEP",
@@ -1363,8 +1363,8 @@
             "sortOrder": 10,
             "language": "it",
             "cardCount": 120,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/d/db/SimboloSetPromo_stella_nera_MEP.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/d/db/SimboloSetPromo_stella_nera_MEP.png",
+            "logo": null
         },
         {
             "id": "NP",
@@ -1373,8 +1373,8 @@
             "sortOrder": 2,
             "language": "it",
             "cardCount": 40,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png",
+            "logo": null
         },
         {
             "id": "POP1",
@@ -1383,8 +1383,8 @@
             "sortOrder": 1,
             "language": "it",
             "cardCount": 17,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/4/43/SimboloSetPOP_Serie_1.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/4/43/SimboloSetPOP_Serie_1.png",
+            "logo": null
         },
         {
             "id": "POP2",
@@ -1393,8 +1393,8 @@
             "sortOrder": 2,
             "language": "it",
             "cardCount": 17,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/b/b4/SimboloSetPOP_Serie_2.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/b/b4/SimboloSetPOP_Serie_2.png",
+            "logo": null
         },
         {
             "id": "POP3",
@@ -1403,8 +1403,8 @@
             "sortOrder": 3,
             "language": "it",
             "cardCount": 17,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/3/3b/SimboloSetPOP_Serie_3.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/3/3b/SimboloSetPOP_Serie_3.png",
+            "logo": null
         },
         {
             "id": "POP4",
@@ -1413,8 +1413,8 @@
             "sortOrder": 4,
             "language": "it",
             "cardCount": 17,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/d/da/SimboloSetPOP_Serie_4.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/d/da/SimboloSetPOP_Serie_4.png",
+            "logo": null
         },
         {
             "id": "POP5",
@@ -1423,8 +1423,8 @@
             "sortOrder": 5,
             "language": "it",
             "cardCount": 17,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/f/ff/SimboloSetPOP_Serie_5.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/f/ff/SimboloSetPOP_Serie_5.png",
+            "logo": null
         },
         {
             "id": "POP6",
@@ -1433,8 +1433,8 @@
             "sortOrder": 6,
             "language": "it",
             "cardCount": 17,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/d/d4/SimboloSetPOP_Serie_6.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/d/d4/SimboloSetPOP_Serie_6.png",
+            "logo": null
         },
         {
             "id": "POP7",
@@ -1443,8 +1443,8 @@
             "sortOrder": 7,
             "language": "en",
             "cardCount": 17,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/c/cc/SimboloSetPOP_Serie_7.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/c/cc/SimboloSetPOP_Serie_7.png",
+            "logo": null
         },
         {
             "id": "POP8",
@@ -1453,8 +1453,8 @@
             "sortOrder": 8,
             "language": "it",
             "cardCount": 17,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/a/a1/SimboloSetPOP_Serie_8.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/a/a1/SimboloSetPOP_Serie_8.png",
+            "logo": null
         },
         {
             "id": "POP9",
@@ -1463,8 +1463,8 @@
             "sortOrder": 9,
             "language": "it",
             "cardCount": 17,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/b/b3/SimboloSetPOP_Serie_9.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/b/b3/SimboloSetPOP_Serie_9.png",
+            "logo": null
         },
         {
             "id": "SMP",
@@ -1474,8 +1474,8 @@
             "language": "it",
             "cardCount": 248,
             "yellowAAlternateCardCount": 3,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png",
+            "logo": null
         },
         {
             "id": "SVE",
@@ -1484,8 +1484,8 @@
             "sortOrder": 1,
             "language": "it",
             "cardCount": 24,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/2/21/SimboloSetEnergie_base_SVE.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/2/21/SimboloSetEnergie_base_SVE.png",
+            "logo": null
         },
         {
             "id": "SVP",
@@ -1494,8 +1494,8 @@
             "sortOrder": 9,
             "language": "it",
             "cardCount": 226,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/9/9d/SimboloSetPromo_stella_nera_SVP.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/9/9d/SimboloSetPromo_stella_nera_SVP.png",
+            "logo": null
         },
         {
             "id": "SWSHP",
@@ -1504,8 +1504,8 @@
             "sortOrder": 8,
             "language": "it",
             "cardCount": 307,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png",
+            "logo": null
         },
         {
             "id": "WP",
@@ -1514,8 +1514,8 @@
             "sortOrder": 1,
             "language": "it",
             "cardCount": 53,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png",
+            "logo": null
         },
         {
             "id": "XYP",
@@ -1525,8 +1525,8 @@
             "language": "it",
             "cardCount": 211,
             "yellowAAlternateCardCount": 5,
-            "logo": null,
-            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png"
+            "symbol": "https://media.pokemoncentral.it/wiki/5/59/SimboloSetPromo.png",
+            "logo": null
         }
     ]
 }
