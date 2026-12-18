@@ -43,3 +43,27 @@ export function setCardImage(imageElement, card, loading = "lazy")
 
     imageElement.src = card.image;
 }
+
+export function setMetadataImage(imageElement, imageUrl, loading = "lazy")
+{
+    imageElement.alt = "";
+    imageElement.loading = loading;
+    imageElement.onerror = null;
+
+    if (imageUrl == null)
+    {
+        imageElement.src = missingImage;
+        imageElement.dataset.placeholder = "missing";
+        return;
+    }
+
+    imageElement.dataset.placeholder = "";
+    imageElement.onerror = () =>
+    {
+        imageElement.onerror = null;
+        imageElement.src = brokenImage;
+        imageElement.dataset.placeholder = "error";
+    };
+
+    imageElement.src = imageUrl;
+}
