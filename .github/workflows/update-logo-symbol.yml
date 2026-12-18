@@ -1,4 +1,4 @@
-name: Update Logo Symbol URLs
+name: Update Logo Symbol
 
 on:
   workflow_dispatch:
@@ -22,14 +22,20 @@ jobs:
       - name: Update logo and symbol URLs
         run: python python/update_logo_symbol.py
 
-      - name: Commit and push changes
+      - name: Generate catalog index
+        run: python python/create_catalog_index.py
+
+      - name: Commit changes
         run: |
+          git add data/expansions data/groups data/catalog-index.json
+
+          if git diff --cached --quiet; then
+            echo "All files are already up to date."
+            exit 0
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/expansions data/groups
-
-          if ! git diff --cached --quiet; then
-            git commit -m "Update logo and symbol URLs"
-            git push
-          fi
+          git commit -m "Update logo and symbol URLs"
+          git push
