@@ -6,6 +6,7 @@
         "month": 1,
         "language": "it",
         "cardCount": 180,
+				"variantsCardCount": 298,
         "symbol": "https://media.pokemoncentral.it/wiki/e/ec/SimboloSetEvoluzioni_Prismatiche.png",
         "logo": "https://media.pokemoncentral.it/wiki/4/47/Evoluzioni_Prismatiche_logo.png"
     },
@@ -1292,5 +1293,2072 @@
         "SVP-174",
         "SVP-175",
         "SVP-176"
+    ],
+    "cardVariants": [
+        {
+            "originalCardId": "PRE-001/131",
+            "variants": [
+                {
+                    "id": "PRE-001/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-001/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-001/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-002/131",
+            "variants": [
+                {
+                    "id": "PRE-002/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-002/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-002/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-003/131",
+            "variants": [
+                {
+                    "id": "PRE-003/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-003/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-003/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-004/131",
+            "variants": [
+                {
+                    "id": "PRE-004/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-004/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-004/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-004/131-holo-cosmos-stamp-player-rewards",
+                    "type": "Holo Cosmos Stamp Player Rewards",
+                    "image": null
+                },
+                {
+                    "id": "PRE-004/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-005/131",
+            "variants": [
+                {
+                    "id": "PRE-005/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-005/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-005/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-006/131",
+            "variants": [
+                {
+                    "id": "PRE-006/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                },
+                {
+                    "id": "PRE-006/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-007/131",
+            "variants": [
+                {
+                    "id": "PRE-007/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-007/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-007/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-008/131",
+            "variants": [
+                {
+                    "id": "PRE-008/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-008/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-008/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-009/131",
+            "variants": [
+                {
+                    "id": "PRE-009/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-009/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-009/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-010/131",
+            "variants": [
+                {
+                    "id": "PRE-010/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-010/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-010/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-013/131",
+            "variants": [
+                {
+                    "id": "PRE-013/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-013/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-013/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-014/131",
+            "variants": [
+                {
+                    "id": "PRE-014/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                },
+                {
+                    "id": "PRE-014/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-015/131",
+            "variants": [
+                {
+                    "id": "PRE-015/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-015/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-015/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-016/131",
+            "variants": [
+                {
+                    "id": "PRE-016/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-016/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-016/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-018/131",
+            "variants": [
+                {
+                    "id": "PRE-018/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-018/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-018/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-019/131",
+            "variants": [
+                {
+                    "id": "PRE-019/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-019/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-019/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-020/131",
+            "variants": [
+                {
+                    "id": "PRE-020/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-020/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-020/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-021/131",
+            "variants": [
+                {
+                    "id": "PRE-021/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-021/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-021/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-022/131",
+            "variants": [
+                {
+                    "id": "PRE-022/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-022/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-022/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-023/131",
+            "variants": [
+                {
+                    "id": "PRE-023/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                },
+                {
+                    "id": "PRE-023/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-024/131",
+            "variants": [
+                {
+                    "id": "PRE-024/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-024/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-024/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-025/131",
+            "variants": [
+                {
+                    "id": "PRE-025/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-025/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-025/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-026/131",
+            "variants": [
+                {
+                    "id": "PRE-026/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                },
+                {
+                    "id": "PRE-026/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                },
+                {
+                    "id": "PRE-026/131-snowflake-stamp",
+                    "type": "Snowflake stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-029/131",
+            "variants": [
+                {
+                    "id": "PRE-029/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-029/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-029/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-030/131",
+            "variants": [
+                {
+                    "id": "PRE-030/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                },
+                {
+                    "id": "PRE-030/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-033/131",
+            "variants": [
+                {
+                    "id": "PRE-033/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-033/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-033/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-034/131",
+            "variants": [
+                {
+                    "id": "PRE-034/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                },
+                {
+                    "id": "PRE-034/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-035/131",
+            "variants": [
+                {
+                    "id": "PRE-035/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-035/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-035/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-036/131",
+            "variants": [
+                {
+                    "id": "PRE-036/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-036/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-036/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-037/131",
+            "variants": [
+                {
+                    "id": "PRE-037/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-037/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-037/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-038/131",
+            "variants": [
+                {
+                    "id": "PRE-038/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-038/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-038/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-039/131",
+            "variants": [
+                {
+                    "id": "PRE-039/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-039/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-039/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-040/131",
+            "variants": [
+                {
+                    "id": "PRE-040/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-040/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-040/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-040/131-stamp-30th-pokeday",
+                    "type": "Stamp 30th Pokeday",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-041/131",
+            "variants": [
+                {
+                    "id": "PRE-041/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-042/131",
+            "variants": [
+                {
+                    "id": "PRE-042/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-042/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-042/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-043/131",
+            "variants": [
+                {
+                    "id": "PRE-043/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-043/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-043/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-044/131",
+            "variants": [
+                {
+                    "id": "PRE-044/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-044/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-044/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-045/131",
+            "variants": [
+                {
+                    "id": "PRE-045/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-045/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-045/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-046/131",
+            "variants": [
+                {
+                    "id": "PRE-046/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-046/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-046/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-047/131",
+            "variants": [
+                {
+                    "id": "PRE-047/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-047/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-047/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-048/131",
+            "variants": [
+                {
+                    "id": "PRE-048/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-048/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-048/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-049/131",
+            "variants": [
+                {
+                    "id": "PRE-049/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-049/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-049/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-050/131",
+            "variants": [
+                {
+                    "id": "PRE-050/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-050/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-050/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-051/131",
+            "variants": [
+                {
+                    "id": "PRE-051/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-052/131",
+            "variants": [
+                {
+                    "id": "PRE-052/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-052/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-052/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-053/131",
+            "variants": [
+                {
+                    "id": "PRE-053/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-053/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-053/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-054/131",
+            "variants": [
+                {
+                    "id": "PRE-054/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-054/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-054/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-055/131",
+            "variants": [
+                {
+                    "id": "PRE-055/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-055/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-055/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-057/131",
+            "variants": [
+                {
+                    "id": "PRE-057/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-057/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-057/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-059/131",
+            "variants": [
+                {
+                    "id": "PRE-059/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-059/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-059/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-060/131",
+            "variants": [
+                {
+                    "id": "PRE-060/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                },
+                {
+                    "id": "PRE-060/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-061/131",
+            "variants": [
+                {
+                    "id": "PRE-061/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-061/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-061/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-062/131",
+            "variants": [
+                {
+                    "id": "PRE-062/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-062/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-062/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-063/131",
+            "variants": [
+                {
+                    "id": "PRE-063/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-063/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-063/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-064/131",
+            "variants": [
+                {
+                    "id": "PRE-064/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-065/131",
+            "variants": [
+                {
+                    "id": "PRE-065/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-065/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-065/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-066/131",
+            "variants": [
+                {
+                    "id": "PRE-066/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-066/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-066/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-067/131",
+            "variants": [
+                {
+                    "id": "PRE-067/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-067/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-067/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-068/131",
+            "variants": [
+                {
+                    "id": "PRE-068/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-068/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-068/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-069/131",
+            "variants": [
+                {
+                    "id": "PRE-069/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-069/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-069/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-070/131",
+            "variants": [
+                {
+                    "id": "PRE-070/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-070/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-070/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-071/131",
+            "variants": [
+                {
+                    "id": "PRE-071/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-071/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-071/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-072/131",
+            "variants": [
+                {
+                    "id": "PRE-072/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-072/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-072/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-074/131",
+            "variants": [
+                {
+                    "id": "PRE-074/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-074/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-074/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-074/131-pokemon-day-2025-stamp",
+                    "type": "Pokémon Day 2025 stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-075/131",
+            "variants": [
+                {
+                    "id": "PRE-075/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                },
+                {
+                    "id": "PRE-075/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-076/131",
+            "variants": [
+                {
+                    "id": "PRE-076/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-077/131",
+            "variants": [
+                {
+                    "id": "PRE-077/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-077/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-077/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-078/131",
+            "variants": [
+                {
+                    "id": "PRE-078/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-078/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-078/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-079/131",
+            "variants": [
+                {
+                    "id": "PRE-079/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-079/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-079/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-080/131",
+            "variants": [
+                {
+                    "id": "PRE-080/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-080/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-080/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-081/131",
+            "variants": [
+                {
+                    "id": "PRE-081/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-081/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-081/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-082/131",
+            "variants": [
+                {
+                    "id": "PRE-082/131-holo",
+                    "type": "Holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-082/131-stamp",
+                    "type": "Stamp",
+                    "image": null
+                },
+                {
+                    "id": "PRE-082/131-stamp-2",
+                    "type": "Stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-083/131",
+            "variants": [
+                {
+                    "id": "PRE-083/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-083/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-083/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-084/131",
+            "variants": [
+                {
+                    "id": "PRE-084/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-084/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-084/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-085/131",
+            "variants": [
+                {
+                    "id": "PRE-085/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-085/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-085/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-086/131",
+            "variants": [
+                {
+                    "id": "PRE-086/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-086/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-086/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-086/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-087/131",
+            "variants": [
+                {
+                    "id": "PRE-087/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-087/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-087/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-088/131",
+            "variants": [
+                {
+                    "id": "PRE-088/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-088/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-088/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-089/131",
+            "variants": [
+                {
+                    "id": "PRE-089/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-089/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-089/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-090/131",
+            "variants": [
+                {
+                    "id": "PRE-090/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-090/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                },
+                {
+                    "id": "PRE-090/131-master-ball",
+                    "type": "Master Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-093/131",
+            "variants": [
+                {
+                    "id": "PRE-093/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-093/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-094/131",
+            "variants": [
+                {
+                    "id": "PRE-094/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-094/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-095/131",
+            "variants": [
+                {
+                    "id": "PRE-095/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-095/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-096/131",
+            "variants": [
+                {
+                    "id": "PRE-096/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-096/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-097/131",
+            "variants": [
+                {
+                    "id": "PRE-097/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-097/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-098/131",
+            "variants": [
+                {
+                    "id": "PRE-098/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-098/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-099/131",
+            "variants": [
+                {
+                    "id": "PRE-099/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-099/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-100/131",
+            "variants": [
+                {
+                    "id": "PRE-100/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-100/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-101/131",
+            "variants": [
+                {
+                    "id": "PRE-101/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-101/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-102/131",
+            "variants": [
+                {
+                    "id": "PRE-102/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-102/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-103/131",
+            "variants": [
+                {
+                    "id": "PRE-103/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-103/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-104/131",
+            "variants": [
+                {
+                    "id": "PRE-104/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-104/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-105/131",
+            "variants": [
+                {
+                    "id": "PRE-105/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-105/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-106/131",
+            "variants": [
+                {
+                    "id": "PRE-106/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-106/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-107/131",
+            "variants": [
+                {
+                    "id": "PRE-107/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-107/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-108/131",
+            "variants": [
+                {
+                    "id": "PRE-108/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-108/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-109/131",
+            "variants": [
+                {
+                    "id": "PRE-109/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-109/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-110/131",
+            "variants": [
+                {
+                    "id": "PRE-110/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-110/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-111/131",
+            "variants": [
+                {
+                    "id": "PRE-111/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-111/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-112/131",
+            "variants": [
+                {
+                    "id": "PRE-112/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-112/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-113/131",
+            "variants": [
+                {
+                    "id": "PRE-113/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-113/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-114/131",
+            "variants": [
+                {
+                    "id": "PRE-114/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-114/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-115/131",
+            "variants": [
+                {
+                    "id": "PRE-115/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-115/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-116/131",
+            "variants": [
+                {
+                    "id": "PRE-116/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-118/131",
+            "variants": [
+                {
+                    "id": "PRE-118/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-118/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-120/131",
+            "variants": [
+                {
+                    "id": "PRE-120/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-120/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-121/131",
+            "variants": [
+                {
+                    "id": "PRE-121/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-121/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-122/131",
+            "variants": [
+                {
+                    "id": "PRE-122/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-122/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-123/131",
+            "variants": [
+                {
+                    "id": "PRE-123/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-123/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-124/131",
+            "variants": [
+                {
+                    "id": "PRE-124/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-124/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-125/131",
+            "variants": [
+                {
+                    "id": "PRE-125/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-125/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-126/131",
+            "variants": [
+                {
+                    "id": "PRE-126/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-126/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-127/131",
+            "variants": [
+                {
+                    "id": "PRE-127/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-127/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-129/131",
+            "variants": [
+                {
+                    "id": "PRE-129/131-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "PRE-130/131",
+            "variants": [
+                {
+                    "id": "PRE-130/131-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": null
+                },
+                {
+                    "id": "PRE-130/131-poke-ball",
+                    "type": "Poké Ball",
+                    "image": null
+                }
+            ]
+        }
     ]
 }
