@@ -53,6 +53,7 @@ export function setCardImage(imageElement, card, loading = "lazy")
 {
     imageElement.alt = card.name;
     imageElement.loading = loading;
+    imageElement.referrerPolicy = "no-referrer";
     imageElement.onerror = null;
 
     if (card.image === null)
