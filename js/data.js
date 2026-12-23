@@ -228,10 +228,85 @@ export async function loadItemData(id)
     await loadAdditionalCards(data.energies, "Energie");
     await loadAdditionalCards(data.promo, "Promo");
 
-    data.cards = [
+    const cards = [
         ...data.cards,
         ...additionalCards
     ];
+
+    if (data.cardVariants !== undefined)
+    {
+        if (!Array.isArray(data.cardVariants))
+        {
+            throw new Error(`Elenco varianti non valido: ${id}`);
+        }
+
+        const variantsByCard = new Map();
+
+        data.cardVariants.forEach(entry =>
+        {
+            if (
+                !entry ||
+                typeof entry.originalCardId !== "string" ||
+                !Array.isArray(entry.variants)
+            )
+            {
+                throw new Error(`Struttura varianti non valida: ${id}`);
+            }
+
+            if (variantsByCard.has(entry.originalCardId))
+            {
+                throw new Error(`Varianti duplicate: ${entry.originalCardId}`);
+            }
+
+            const originalCard = cards.find(
+                card => card.id === entry.originalCardId
+            );
+
+            if (!originalCard)
+            {
+                throw new Error(`Carta originale non trovata: ${entry.originalCardId}`);
+            }
+
+            entry.variants.forEach(variant =>
+            {
+                if (
+                    !variant ||
+                    typeof variant.id !== "string" ||
+                    typeof variant.type !== "string" ||
+                    (
+                        variant.image !== null &&
+                        typeof variant.image !== "string"
+                    )
+                )
+                {
+                    throw new Error(`Struttura variante non valida: ${entry.originalCardId}`);
+                }
+            });
+
+            variantsByCard.set(entry.originalCardId, entry.variants);
+        });
+
+        data.cards = cards.flatMap(card =>
+        {
+            const variants = variantsByCard.get(card.id) || [];
+
+            return [
+                card,
+                ...variants.map(variant => ({
+                    ...card,
+                    ...variant,
+                    name: card.name,
+                    number: card.number,
+                    image: variant.image,
+                    section: card.section
+                }))
+            ];
+        });
+    }
+    else
+    {
+        data.cards = cards;
+    }
 
     return data;
 }
