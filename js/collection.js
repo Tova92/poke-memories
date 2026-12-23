@@ -81,7 +81,17 @@ export function renderCards(openModal)
             const name = document.createElement("div");
             name.className = "card-name";
             name.textContent = card.name;
-
+            
+            const type = card.type
+                ? document.createElement("div")
+                : null;
+            
+            if (type)
+            {
+                type.className = "card-type";
+                type.textContent = card.type;
+            }
+            
             const number = document.createElement("div");
             number.className = "card-number";
             number.textContent = `#${card.number}`;
@@ -90,7 +100,14 @@ export function renderCards(openModal)
             status.className = "card-status";
             status.textContent = isOwned ? "✓ Acquisita" : "○ Mancante";
 
-            element.append(imageContainer, name, number, status);
+            element.append(imageContainer, name);
+
+            if (type)
+            {
+                element.appendChild(type);
+            }
+            
+            element.append(number, status);
             element.addEventListener("click", () => openModal(card.id));
             elements.grid.appendChild(element);
         });
