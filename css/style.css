@@ -274,6 +274,14 @@
      overflow-wrap: anywhere;
  }
 
+ .card-type {
+     margin-top: 4px;
+     color: #c9a7ff;
+     font-size: 10px;
+     font-weight: normal;
+     overflow-wrap: anywhere;
+ }
+ 
  .card-number {
      font-size: 10px;
      color: #aaa1bd;
