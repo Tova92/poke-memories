@@ -402,6 +402,11 @@
      margin: 0 0 15px;
  }
 
+ .modal-details #modalType {
+     font-size: 12px;
+     margin-top: -9px;
+ }
+
  .modal-status,
  .modal-eye {
      border: 0;
