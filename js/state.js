@@ -28,5 +28,6 @@ export const elements = {
     toggleVisibility: document.getElementById("toggleVisibility"),
     modalName: document.getElementById("modalName"),
     modalNumber: document.getElementById("modalNumber"),
+    modalType: document.getElementById("modalType"),
     toggleStatus: document.getElementById("toggleStatus")
 };
