@@ -29,6 +29,8 @@ export function updateModal()
 
     elements.modalName.textContent = card.name;
     elements.modalNumber.textContent = `Carta #${card.number}`;
+    elements.modalType.textContent = card.type || "";
+    elements.modalType.hidden = !card.type;
     elements.toggleStatus.textContent = isOwned
         ? "Rimuovi dai posseduti"
         : "Segna come acquisita";
