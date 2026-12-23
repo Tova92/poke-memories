@@ -334,6 +334,31 @@ export function validateItemData(data)
         }
     }
 
+    if (data.cardVariants !== undefined)
+    {
+        if (!Array.isArray(data.cardVariants))
+        {
+            throw new Error("Struttura cardVariants non valida");
+        }
+    
+        const validVariants = data.cardVariants.every(entry =>
+            entry &&
+            typeof entry.originalCardId === "string" &&
+            Array.isArray(entry.variants) &&
+            entry.variants.every(variant =>
+                variant &&
+                typeof variant.id === "string" &&
+                typeof variant.type === "string" &&
+                (variant.image === null || typeof variant.image === "string")
+            )
+        );
+    
+        if (!validVariants)
+        {
+            throw new Error("Una o più varianti hanno dati mancanti o non validi");
+        }
+    }
+    
     const validCards = data.cards.every(card =>
         card &&
         typeof card.id === "string" &&
