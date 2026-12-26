@@ -6,6 +6,7 @@
         "month": 9,
         "language": "it",
         "cardCount": 207,
+        "variantsCardCount": 165,
         "symbol": "https://media.pokemoncentral.it/wiki/9/9e/SimboloSet151.png",
         "logo": "https://media.pokemoncentral.it/wiki/5/57/151_logo.png"
     },
@@ -1469,5 +1470,1612 @@
         "SVE-006",
         "SVE-007",
         "SVE-008"
+    ],
+    "promo": [
+        "SVP-046",
+        "SVP-047",
+        "SVP-048",
+        "SVP-049",
+        "SVP-050",
+        "SVP-052",
+        "SVP-052",
+        "SVP-053"
+    ],
+    "cardVariants": [
+        {
+            "originalCardId": "MEW-001/165",
+            "variants": [
+                {
+                    "id": "MEW-001/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/bfqnvrgzoo2cumixj79c2nyfano2"
+                },
+                {
+                    "id": "MEW-001/165-stamp",
+                    "type": "Stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-002/165",
+            "variants": [
+                {
+                    "id": "MEW-002/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/z9hhx55jf9pmuzqbgn3vxy2mfe9y"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-004/165",
+            "variants": [
+                {
+                    "id": "MEW-004/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/b38ms3584pqxisz786wy6eru3zmb"
+                },
+                {
+                    "id": "MEW-004/165-holo",
+                    "type": "Holo",
+                    "image": null
+                },
+                {
+                    "id": "MEW-004/165-gamestop-stamp",
+                    "type": "GameStop stamp",
+                    "image": null
+                },
+                {
+                    "id": "MEW-004/165-reverse-stamp-eb-games",
+                    "type": "Reverse Stamp EB Games",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-005/165",
+            "variants": [
+                {
+                    "id": "MEW-005/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/u42fltncxv0h3c98iy988gdi1897"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-007/165",
+            "variants": [
+                {
+                    "id": "MEW-007/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/z5tff7k5dpw5vh5ks6ggx4dws9yl"
+                },
+                {
+                    "id": "MEW-007/165-pokemon-center-stamp",
+                    "type": "Pokémon Center stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-008/165",
+            "variants": [
+                {
+                    "id": "MEW-008/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/xq7jk94dbugxd07lrbnz2xudtcpg"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-010/165",
+            "variants": [
+                {
+                    "id": "MEW-010/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/d4kxnpm8lal9in4s1auyj7ggsv0z"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-011/165",
+            "variants": [
+                {
+                    "id": "MEW-011/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/3iviy1t6cyntwjkinthwg8dtldd9"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-012/165",
+            "variants": [
+                {
+                    "id": "MEW-012/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/q7lg2zvibjk09c4n1znt3sf9f7nl"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-013/165",
+            "variants": [
+                {
+                    "id": "MEW-013/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/2v9si2sjxr729dnihy8plyhqdhae"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-014/165",
+            "variants": [
+                {
+                    "id": "MEW-014/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ibo7kyn1useuzw81k2md75lvaxks"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-015/165",
+            "variants": [
+                {
+                    "id": "MEW-015/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/844pdyugrec32apwcohuf6sds60p"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-016/165",
+            "variants": [
+                {
+                    "id": "MEW-016/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/knmeqm9f180djrz6to9ilm6ess84"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-017/165",
+            "variants": [
+                {
+                    "id": "MEW-017/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/fkj9urpfmefuvx0b2kavxccu72fn"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-018/165",
+            "variants": [
+                {
+                    "id": "MEW-018/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/6az6vuvq366o3azefwv2tr6up2hu"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-019/165",
+            "variants": [
+                {
+                    "id": "MEW-019/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/484x6pw851jk0psslcpfj27qf0um"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-020/165",
+            "variants": [
+                {
+                    "id": "MEW-020/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/hlb7y9f24nrzlpgmu2dekrp5cp8m"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-021/165",
+            "variants": [
+                {
+                    "id": "MEW-021/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/j2lkc2jbu7k6o9bfx5v7idg1y8so"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-022/165",
+            "variants": [
+                {
+                    "id": "MEW-022/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/efn4kx2w9xjhn736aritpm7xgiqv"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-023/165",
+            "variants": [
+                {
+                    "id": "MEW-023/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/nh424o8or02a7qrzsgk439lth7n1"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-025/165",
+            "variants": [
+                {
+                    "id": "MEW-025/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/75xyma5fwhamt3i06hxgzpw15ock"
+                },
+                {
+                    "id": "MEW-025/165-pokemon-together-stamp",
+                    "type": "Pokémon Together stamp",
+                    "image": null
+                },
+                {
+                    "id": "MEW-025/165-snowflake-stamp",
+                    "type": "Snowflake stamp",
+                    "image": "https://cdn.artofpkm.com/st78hpu0dtysptx5o12o5oisxewt"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-026/165",
+            "variants": [
+                {
+                    "id": "MEW-026/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/1b8xoyopadfit9i35rj82hwrjxy4"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-027/165",
+            "variants": [
+                {
+                    "id": "MEW-027/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/gs72jdwtod63pzkwk129n78piu62"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-028/165",
+            "variants": [
+                {
+                    "id": "MEW-028/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/4vtp5wwc9hy6ak5722swke56rjp5"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-029/165",
+            "variants": [
+                {
+                    "id": "MEW-029/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/1hau1uttf0dzkjmutz100mn2jyfw"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-030/165",
+            "variants": [
+                {
+                    "id": "MEW-030/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/okumhbj0igzlala4aturz3ecqt59"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-031/165",
+            "variants": [
+                {
+                    "id": "MEW-031/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/s82qsqi68ljkzvovbyygbpkb4cm1"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-032/165",
+            "variants": [
+                {
+                    "id": "MEW-032/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ehwazwsq9nsx3l59svt910x2shwc"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-033/165",
+            "variants": [
+                {
+                    "id": "MEW-033/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/qls32kpnlnh7xjj171r8n3cw43wk"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-034/165",
+            "variants": [
+                {
+                    "id": "MEW-034/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/1eoiel8t4rlc4fqpcda8k7nz9yw6"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-035/165",
+            "variants": [
+                {
+                    "id": "MEW-035/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/8hkdkkr0j08ii02unbs4avokjtcl"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-036/165",
+            "variants": [
+                {
+                    "id": "MEW-036/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/n4awbuyrvu2yigps1ihnpqpxeiw7"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-037/165",
+            "variants": [
+                {
+                    "id": "MEW-037/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ld1ncl6ritt14jtj0a1zrknb3jem"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-039/165",
+            "variants": [
+                {
+                    "id": "MEW-039/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/caslxdookug68kvhac3bx54o42wu"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-041/165",
+            "variants": [
+                {
+                    "id": "MEW-041/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/nj1fsxkh75zj390dhh2e8ntpyjfh"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-042/165",
+            "variants": [
+                {
+                    "id": "MEW-042/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/3n3w9igacwklfxu1dspizk3jtypp"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-043/165",
+            "variants": [
+                {
+                    "id": "MEW-043/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/gv7gffwvt2prov7n5brjn2evl8pi"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-044/165",
+            "variants": [
+                {
+                    "id": "MEW-044/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ehz63dbxsgs6haz8w945sfja7vh8"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-045/165",
+            "variants": [
+                {
+                    "id": "MEW-045/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/st4q7um2hgjn3c66ncfhr3ca002i"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-046/165",
+            "variants": [
+                {
+                    "id": "MEW-046/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ozkrtm871chat2y2vf2u4th3ks89"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-047/165",
+            "variants": [
+                {
+                    "id": "MEW-047/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/tmaardw495twhdnd3gn2yykwa0no"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-048/165",
+            "variants": [
+                {
+                    "id": "MEW-048/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/l2xkeh1xz8edpolcxz49rd7vs3ot"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-049/165",
+            "variants": [
+                {
+                    "id": "MEW-049/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/f7s8xzd7daesbfunhlz81czv2pxd"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-050/165",
+            "variants": [
+                {
+                    "id": "MEW-050/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/2a415sq952kiamy08i3p2j4gzz97"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-051/165",
+            "variants": [
+                {
+                    "id": "MEW-051/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/mocvi5tng6brmiaegggfc7efozpz"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-052/165",
+            "variants": [
+                {
+                    "id": "MEW-052/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/oa78mrtf1oazug0vvj35gt2j8uqb"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-053/165",
+            "variants": [
+                {
+                    "id": "MEW-053/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/g3o19pxvokc3ha7uubihm5zyqa5u"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-054/165",
+            "variants": [
+                {
+                    "id": "MEW-054/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/69rt3wj73relkinuawbsmrgcfcim"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-055/165",
+            "variants": [
+                {
+                    "id": "MEW-055/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/d5y1i4shlnioyu01ahhc4i1jbmno"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-056/165",
+            "variants": [
+                {
+                    "id": "MEW-056/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/hh9w7ua5t1l744lz2b216l3zo3sq"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-057/165",
+            "variants": [
+                {
+                    "id": "MEW-057/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/kqzmrcyacfmredt9c1revkppb938"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-058/165",
+            "variants": [
+                {
+                    "id": "MEW-058/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/4ms10lztrt0mt68794rrjmai2n8s"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-059/165",
+            "variants": [
+                {
+                    "id": "MEW-059/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/nth6zllgka8413oxs1w20v9sh0wy"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-060/165",
+            "variants": [
+                {
+                    "id": "MEW-060/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/eo879votcyukmoj75sv6j5ap8ys1"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-061/165",
+            "variants": [
+                {
+                    "id": "MEW-061/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/3s5d3z3wp59c9h9a4osbeedjtufs"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-062/165",
+            "variants": [
+                {
+                    "id": "MEW-062/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/cix70d8fkmq4b2de2hci1bnf18to"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-063/165",
+            "variants": [
+                {
+                    "id": "MEW-063/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/yk9bvo366pzmhw9ncx0yn98tuxna"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-064/165",
+            "variants": [
+                {
+                    "id": "MEW-064/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/7asqx4a5w2bunaf181f2jfjuj4fj"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-066/165",
+            "variants": [
+                {
+                    "id": "MEW-066/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/c6qzyc1tu9rvqutdlfgueu8wjji2"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-067/165",
+            "variants": [
+                {
+                    "id": "MEW-067/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/cjsbahwvx609g1b1ny0v78qoneas"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-068/165",
+            "variants": [
+                {
+                    "id": "MEW-068/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/x6svi7mw469cc74e61hdsmp3g0nc"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-069/165",
+            "variants": [
+                {
+                    "id": "MEW-069/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/cp5bveofgfg6im3d649k2a2ag8ke"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-070/165",
+            "variants": [
+                {
+                    "id": "MEW-070/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/uaeanucck7a47euo93cqsiotwx93"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-071/165",
+            "variants": [
+                {
+                    "id": "MEW-071/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/2eemxwgq41iweyadhc3okn60bd5z"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-072/165",
+            "variants": [
+                {
+                    "id": "MEW-072/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/k21mi84jgsy4ijlywd2mryqnjsh6"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-073/165",
+            "variants": [
+                {
+                    "id": "MEW-073/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/16mdn6v9iof10ieksju9dksqk0jf"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-074/165",
+            "variants": [
+                {
+                    "id": "MEW-074/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/5km2gyqva4z7c7l8inu31be6u5qm"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-075/165",
+            "variants": [
+                {
+                    "id": "MEW-075/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/xhrky67jlmpc1am7mtoobr6b5mva"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-077/165",
+            "variants": [
+                {
+                    "id": "MEW-077/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ajxbyhepadcw55ja9b4n54i793gd"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-078/165",
+            "variants": [
+                {
+                    "id": "MEW-078/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/mb7rqq8anoer8x04drhl5xe4nk5k"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-079/165",
+            "variants": [
+                {
+                    "id": "MEW-079/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/yfi7s3e0hg51xz3e2mmpxnwl8sx3"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-080/165",
+            "variants": [
+                {
+                    "id": "MEW-080/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/7js08zcg6vvrfrcin23augzry1fa"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-081/165",
+            "variants": [
+                {
+                    "id": "MEW-081/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ln9zv9kml7xzps01ajm7ce7008kp"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-082/165",
+            "variants": [
+                {
+                    "id": "MEW-082/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/5r3e0179x1kpel66l8fs747gblvt"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-083/165",
+            "variants": [
+                {
+                    "id": "MEW-083/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/589vo129zjgf9c155ruokyo1qtsl"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-084/165",
+            "variants": [
+                {
+                    "id": "MEW-084/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/9dl1g4tx0g8n3orbt8nigtm40ugv"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-085/165",
+            "variants": [
+                {
+                    "id": "MEW-085/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/zz7ze1nfu4byg7464kb0y9r5w8bm"
+                },
+                {
+                    "id": "MEW-085/165-holo-cosmos-stamp-player-rewards",
+                    "type": "Holo Cosmos Stamp Player Rewards",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-086/165",
+            "variants": [
+                {
+                    "id": "MEW-086/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/761u5hzgac2bj88nrvtc75jlzlyi"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-087/165",
+            "variants": [
+                {
+                    "id": "MEW-087/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/4ccx6ghpgyqt0w86djcclujjpusb"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-088/165",
+            "variants": [
+                {
+                    "id": "MEW-088/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/hmkpye9tpikoyv0j5qlfrbe2qozt"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-089/165",
+            "variants": [
+                {
+                    "id": "MEW-089/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/p38svxf8t799hg3jhgps74mo08ie"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-090/165",
+            "variants": [
+                {
+                    "id": "MEW-090/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/8o6aisr22peb513ijg3ywuqmv8je"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-091/165",
+            "variants": [
+                {
+                    "id": "MEW-091/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/aspvrie2o4dgfmuve2r16mlg5dvh"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-092/165",
+            "variants": [
+                {
+                    "id": "MEW-092/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/y1fuckr3j5ncet2ujhofbyqq3w65"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-093/165",
+            "variants": [
+                {
+                    "id": "MEW-093/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/3tlixwvuhi03t3l4u2hy8f0ttxmz"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-094/165",
+            "variants": [
+                {
+                    "id": "MEW-094/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/voon793d5qlqcvi9g3ho9fqwdf5z"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-095/165",
+            "variants": [
+                {
+                    "id": "MEW-095/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/bnw5r6n0uhxgkce7sa1t2k4w52ra"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-096/165",
+            "variants": [
+                {
+                    "id": "MEW-096/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/gu7xmguoup2bsmmuxd4tmme2epde"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-097/165",
+            "variants": [
+                {
+                    "id": "MEW-097/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/3fsyr4tzwzfdp5hocym16x377jfe"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-098/165",
+            "variants": [
+                {
+                    "id": "MEW-098/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/gxfa8v0qyxwhakp4llbexdtg7eq5"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-099/165",
+            "variants": [
+                {
+                    "id": "MEW-099/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/cb4wqc6xqa2ajox6h77c9vn0yl6h"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-100/165",
+            "variants": [
+                {
+                    "id": "MEW-100/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/1cw5z0yqozu0vxna8fnn3vxq1p28"
+                },
+                {
+                    "id": "MEW-100/165-stamp-programme-professeur",
+                    "type": "Stamp Programme Professeur",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-101/165",
+            "variants": [
+                {
+                    "id": "MEW-101/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/mz9epc0negqknwyzxds6rnp505vb"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-102/165",
+            "variants": [
+                {
+                    "id": "MEW-102/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/bzdiqvjt5v5cbz830eshzga3gx0o"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-103/165",
+            "variants": [
+                {
+                    "id": "MEW-103/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/jzb25nnahbuusk15pl5y2xcv5o8b"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-104/165",
+            "variants": [
+                {
+                    "id": "MEW-104/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/bwex2t6hm5drwtpwne54qaov8bnp"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-105/165",
+            "variants": [
+                {
+                    "id": "MEW-105/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/unfujtm6qxtm7398n5pglaqx0a1q"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-106/165",
+            "variants": [
+                {
+                    "id": "MEW-106/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/co6ps4ppipiupkb30q9rdx4lpcyd"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-107/165",
+            "variants": [
+                {
+                    "id": "MEW-107/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ft5db71vy9s98r7z1t3fn6dnxp7i"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-108/165",
+            "variants": [
+                {
+                    "id": "MEW-108/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/zzdtj5ggcp1hnp438e1inbtbvs95"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-109/165",
+            "variants": [
+                {
+                    "id": "MEW-109/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/l970j08c1u3o3jt8y1wcnxawo1ct"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-110/165",
+            "variants": [
+                {
+                    "id": "MEW-110/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/l7rw5q2zesjuts9ret3yv1x929zz"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-111/165",
+            "variants": [
+                {
+                    "id": "MEW-111/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/55d5z1nt7asattouy1r962ftf7an"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-112/165",
+            "variants": [
+                {
+                    "id": "MEW-112/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/d5eawfrkppffzgzhqcd7zpfulon2"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-113/165",
+            "variants": [
+                {
+                    "id": "MEW-113/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/u8jx4wkow5sitdsst6n5rg2amqzv"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-114/165",
+            "variants": [
+                {
+                    "id": "MEW-114/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/jd7zq21v2yulo0vqo3znet9ghzc0"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-116/165",
+            "variants": [
+                {
+                    "id": "MEW-116/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ncg4ie53bhaxhquq5epvyuvm2vpr"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-117/165",
+            "variants": [
+                {
+                    "id": "MEW-117/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ccp1pqqzwqflqxm8jv7bvyjb8lr5"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-118/165",
+            "variants": [
+                {
+                    "id": "MEW-118/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/8l7wibvv27imdab93u9nil7d3wxb"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-119/165",
+            "variants": [
+                {
+                    "id": "MEW-119/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/g0p61695gcgt4vyrpr95sx5lvy87"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-120/165",
+            "variants": [
+                {
+                    "id": "MEW-120/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/6w7npz5wmgo7py18esn6vd92yav0"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-121/165",
+            "variants": [
+                {
+                    "id": "MEW-121/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/1mnyd4lqobje76c7w0n7i90w1c58"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-122/165",
+            "variants": [
+                {
+                    "id": "MEW-122/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/69h59418hnnwpscqc3ywas0v1bln"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-123/165",
+            "variants": [
+                {
+                    "id": "MEW-123/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/8t2oxgwhi5rlxzvwhljz1bks5rwj"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-125/165",
+            "variants": [
+                {
+                    "id": "MEW-125/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ta7nldu8ehhaw6gx00vlmfa2pap3"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-126/165",
+            "variants": [
+                {
+                    "id": "MEW-126/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/780z1t063w1dykngcbctx5vhx0a6"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-127/165",
+            "variants": [
+                {
+                    "id": "MEW-127/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/if65dlppezh5s3b7fmbvvuxlhbb7"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-128/165",
+            "variants": [
+                {
+                    "id": "MEW-128/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/dded2dkt5vxgnxwwnzjf8pfuabj5"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-129/165",
+            "variants": [
+                {
+                    "id": "MEW-129/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/3ybp9vyrp15a474p1bsrut80cmsn"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-130/165",
+            "variants": [
+                {
+                    "id": "MEW-130/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/itroujnk0pibdtjrqtdlint6vjp5"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-131/165",
+            "variants": [
+                {
+                    "id": "MEW-131/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/0oizuqt7moyf5af8jfd14c2f83tr"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-132/165",
+            "variants": [
+                {
+                    "id": "MEW-132/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/qhffdrl8liiav20973o0d0xjv1t3"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-133/165",
+            "variants": [
+                {
+                    "id": "MEW-133/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/3nahrsihw7th763ffhyg3wleu573"
+                },
+                {
+                    "id": "MEW-133/165-pokemon-together-stamp",
+                    "type": "Pokémon Together stamp",
+                    "image": null
+                },
+                {
+                    "id": "MEW-133/165-snowflake-stamp",
+                    "type": "Snowflake stamp",
+                    "image": "https://cdn.artofpkm.com/c77ydzwem373ag32z6z72etavb7k"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-134/165",
+            "variants": [
+                {
+                    "id": "MEW-134/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/t6qxfowm7c10pvkoi4j6o4nox9c5"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-135/165",
+            "variants": [
+                {
+                    "id": "MEW-135/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/kkzr9rkw47mtuhhsnq7xhawqppkx"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-136/165",
+            "variants": [
+                {
+                    "id": "MEW-136/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/x0k9tdbl2edlyz5n50zexgje7aou"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-137/165",
+            "variants": [
+                {
+                    "id": "MEW-137/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/mn0ufx9qybjfuopm0jenaaa6gcbz"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-138/165",
+            "variants": [
+                {
+                    "id": "MEW-138/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ckeqjk5db94feeeskxxpkins7fdq"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-139/165",
+            "variants": [
+                {
+                    "id": "MEW-139/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/5bvig3bw9ovqkjbwm8iqc8epycwj"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-140/165",
+            "variants": [
+                {
+                    "id": "MEW-140/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/2ici2vmwwp6t0ctxxrtygq9qv4a5"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-141/165",
+            "variants": [
+                {
+                    "id": "MEW-141/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/feguc4ltx1bxzcu2b9vxjbeyzduq"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-142/165",
+            "variants": [
+                {
+                    "id": "MEW-142/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/0zc1gggaqqidqlp9mvjdcqqkrmvp"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-143/165",
+            "variants": [
+                {
+                    "id": "MEW-143/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/txdkz2cjz4pp86rqv1heaooy8k69"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-144/165",
+            "variants": [
+                {
+                    "id": "MEW-144/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/6qyf0hm9g0yhoxv5fr8f4ck7yth6"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-146/165",
+            "variants": [
+                {
+                    "id": "MEW-146/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/py5namftefqisum2qk5z6iy60r9t"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-147/165",
+            "variants": [
+                {
+                    "id": "MEW-147/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/kgzwpde4yxuu23d3egs719yxbls5"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-148/165",
+            "variants": [
+                {
+                    "id": "MEW-148/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/eg30943ego7dkuwsxo9x86c5ks6k"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-149/165",
+            "variants": [
+                {
+                    "id": "MEW-149/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/icx5rypm4oclfjdv3fuow7y1j2tx"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-150/165",
+            "variants": [
+                {
+                    "id": "MEW-150/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/vbuwspam1wxmrr16y15cmq1ah2qa"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-151/165",
+            "variants": [
+                {
+                    "id": "MEW-151/165-player-rewards-stamp",
+                    "type": "Player Rewards stamp",
+                    "image": null
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-152/165",
+            "variants": [
+                {
+                    "id": "MEW-152/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/qlked2q21ybehkbrkfgndhppqv56"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-153/165",
+            "variants": [
+                {
+                    "id": "MEW-153/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/7ritu2xr4mi5mqhxq3xi1hpxphp7"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-154/165",
+            "variants": [
+                {
+                    "id": "MEW-154/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/2bjktgimtstjdx0ypygzbumjh85t"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-155/165",
+            "variants": [
+                {
+                    "id": "MEW-155/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/t05tav9gax0cbhhewwxz7t7d5djp"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-156/165",
+            "variants": [
+                {
+                    "id": "MEW-156/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/in0vt3znqzodwi8ysdbb7d5wvrs0"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-157/165",
+            "variants": [
+                {
+                    "id": "MEW-157/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ahgwyovognspntg87jjzu2k16inm"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-158/165",
+            "variants": [
+                {
+                    "id": "MEW-158/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/ccl5g88asesxdaecqb4mp2wfon7s"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-159/165",
+            "variants": [
+                {
+                    "id": "MEW-159/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/eo2qnc25fubxpm7xmc392qu312kz"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-160/165",
+            "variants": [
+                {
+                    "id": "MEW-160/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/6w6k4cvy57foojre8nc6x06c9dyx"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-161/165",
+            "variants": [
+                {
+                    "id": "MEW-161/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/sb1wqy2ozwa5b3r4oelytzfymg8q"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-162/165",
+            "variants": [
+                {
+                    "id": "MEW-162/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/gtjhs0wjdruqwpbo9w9jpg2do0bg"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-163/165",
+            "variants": [
+                {
+                    "id": "MEW-163/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/zr9pbz0t0k5wq6hibnomhys8lc06"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-164/165",
+            "variants": [
+                {
+                    "id": "MEW-164/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/gwww0u75b7d0uhyxl71eooqrfs2g"
+                }
+            ]
+        },
+        {
+            "originalCardId": "MEW-165/165",
+            "variants": [
+                {
+                    "id": "MEW-165/165-reverse-holo",
+                    "type": "Reverse holo",
+                    "image": "https://cdn.artofpkm.com/075ul577cr7aot5kdnnntio7cmk9"
+                }
+            ]
+        }
     ]
 }
