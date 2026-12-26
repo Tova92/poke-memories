@@ -6,7 +6,7 @@
         "month": 1,
         "language": "it",
         "cardCount": 180,
-        "variantsCardCount": 298,
+        "variantsCardCount": 297,
         "symbol": "https://media.pokemoncentral.it/wiki/e/ec/SimboloSetEvoluzioni_Prismatiche.png",
         "logo": "https://media.pokemoncentral.it/wiki/4/47/Evoluzioni_Prismatiche_logo.png"
     },
@@ -2663,11 +2663,6 @@
         {
             "originalCardId": "PRE-082/131",
             "variants": [
-                {
-                    "id": "PRE-082/131-holo",
-                    "type": "Holo",
-                    "image": null
-                },
                 {
                     "id": "PRE-082/131-stamp",
                     "type": "Stamp",
