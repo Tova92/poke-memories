@@ -6,6 +6,7 @@
         "month": 9,
         "language": "it",
         "cardCount": 191,
+				"variantsCardCount": 1,
         "symbol": "https://media.pokemoncentral.it/wiki/0/0a/SimboloSet30%C2%BA_Anniversario.png",
         "logo": "https://media.pokemoncentral.it/wiki/2/25/30_Anniversario_logo.png"
     },
@@ -1376,5 +1377,17 @@
         "MEP-108",
         "MEP-109",
         "MEP-110"
+    ],
+    "cardVariants": [
+        {
+            "originalCardId": "30C-063/128",
+            "variants": [
+                {
+                    "id": "30C-063/128-what-s-your-favorite-stamp",
+                    "type": "“What's your favorite?” stamp",
+                    "image": null
+                }
+            ]
+        }
     ]
 }
